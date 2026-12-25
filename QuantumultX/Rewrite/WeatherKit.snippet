@@ -1,5 +1,5 @@
 #!name =  iRingo: 🌤 WeatherKit (Self-Hosted)
-#!desc = iOS 18 & macOS 15 & watchOS 11\n上游来源: NSRingo/WeatherKit v3.3.2 (Apache-2.0)\n推荐默认配置（无需 BoxJs，即开即用）：\n1. 解锁全部数据集：airQuality / currentWeather / forecastDaily / forecastHourly / forecastNextHour / weatherAlerts\n2. CN 天气与未来一小时降水：彩云天气 (ColorfulClouds)\n3. 天气预警：和风天气网页 (QWeatherWeb)\n4. 空气质量：彩云污染物 + 国标 HJ6332012 换算欧盟 EU_EAQI\n提示：Quantumult X 的 rewrite_remote 不会加载下方 #[filter_local]，请自行在本地 [filter_local] 中添加那 3 条 reject 规则。
+#!desc = iOS 18 & macOS 15 & watchOS 11\n上游来源: NSRingo/WeatherKit v3.3.2 (Apache-2.0)\n推荐默认配置（无需 BoxJs，即开即用）：\n1. 解锁全部数据集：airQuality / currentWeather / forecastDaily / forecastHourly / forecastNextHour / weatherAlerts\n2. CN 天气与未来一小时降水：彩云天气 (ColorfulClouds)\n3. 天气预警：和风天气网页 (QWeatherWeb)\n4. 空气质量：彩云污染物 + 国标 HJ6332012 换算美标 EPA (WAQI_InstantCast_US)\n提示：Quantumult X 的 rewrite_remote 不会加载下方 #[filter_local]，请自行在本地 [filter_local] 中添加那 3 条 reject 规则。
 #!openUrl = http://boxjs.com/#/app/iRingo.WeatherKit
 #!author = VirgilClyne, WordlessEcho, 001, hhh2210 (mirrored by sparkle9906)
 #!homepage = https://NSRingo.github.io/guide/Weather/weather-kit
@@ -16,14 +16,14 @@ host, tether.edge.apple, reject
 
 #[rewrite_local]
 # 🌤 WeatherKit.api.v1.availability.response
-^https?:\/\/weatherkit\.apple\.com\/api\/v1\/availability\/ url script-response-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@7a9c24d02109edf495e0e2a8ae1b58eca843b33d/QuantumultX/Rewrite/WeatherKit/response.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v1\/availability\/ url script-response-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@f0625a4aa2d0b62e3125788b578f82c795e670a4/QuantumultX/Rewrite/WeatherKit/response.bundle.js
 # 🌤 WeatherKit.api.v1.airQualityScale.request
-^https?:\/\/weatherkit\.apple\.com\/api\/v1\/airQualityScale\/ url script-request-header https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@7a9c24d02109edf495e0e2a8ae1b58eca843b33d/QuantumultX/Rewrite/WeatherKit/request.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v1\/airQualityScale\/ url script-request-header https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@f0625a4aa2d0b62e3125788b578f82c795e670a4/QuantumultX/Rewrite/WeatherKit/request.bundle.js
 # 🌤 WeatherKit.api.v1.weatherAlerts.response
-^https?:\/\/weatherkit\.apple\.com\/api\/v1\/weatherAlerts\?[^#]*&ids=[^&#]*-[0-9]{9}(?:&|$) url script-echo-response https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@7a9c24d02109edf495e0e2a8ae1b58eca843b33d/QuantumultX/Rewrite/WeatherKit/request.bundle.js
-^https?:\/\/weatherkit\.apple\.com\/api\/v1\/weatherAlerts\?[^#]*&ids=-?[0-9]+(?:\.[0-9]+)?,-?[0-9]+(?:\.[0-9]+)?(?:&|$) url script-echo-response https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@7a9c24d02109edf495e0e2a8ae1b58eca843b33d/QuantumultX/Rewrite/WeatherKit/request.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v1\/weatherAlerts\?[^#]*&ids=[^&#]*-[0-9]{9}(?:&|$) url script-echo-response https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@f0625a4aa2d0b62e3125788b578f82c795e670a4/QuantumultX/Rewrite/WeatherKit/request.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v1\/weatherAlerts\?[^#]*&ids=-?[0-9]+(?:\.[0-9]+)?,-?[0-9]+(?:\.[0-9]+)?(?:&|$) url script-echo-response https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@f0625a4aa2d0b62e3125788b578f82c795e670a4/QuantumultX/Rewrite/WeatherKit/request.bundle.js
 # 🌤 WeatherKit.api.v2.weather.response
-^https?:\/\/weatherkit\.apple\.com\/api\/v2\/weather\/ url script-response-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@7a9c24d02109edf495e0e2a8ae1b58eca843b33d/QuantumultX/Rewrite/WeatherKit/response.bundle.js
+^https?:\/\/weatherkit\.apple\.com\/api\/v2\/weather\/ url script-response-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@f0625a4aa2d0b62e3125788b578f82c795e670a4/QuantumultX/Rewrite/WeatherKit/response.bundle.js
 
 #[mitm]
 hostname = weatherkit.apple.com

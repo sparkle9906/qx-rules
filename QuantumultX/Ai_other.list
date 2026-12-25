@@ -1,5 +1,5 @@
 # Ai_other rules for Quantumult X
-# Rules: 49
+# Rules: 45
 
 host, trae-api-sg.mchost.guru, Ai_other
 host-suffix, augmentcode.com, Ai_other
@@ -18,9 +18,6 @@ host-suffix, edgeservices.bing.com, Ai_other
 host-suffix, elevenlabs.io, Ai_other
 host-suffix, fireworks.ai, Ai_other
 host-suffix, githubcopilot.com, Ai_other
-host-suffix, grok.com, Ai_other
-host-suffix, grok.x.com, Ai_other
-host-suffix, grokusercontent.com, Ai_other
 host-suffix, groq.com, Ai_other
 host-suffix, hf.co, Ai_other
 host-suffix, huggingface.co, Ai_other
@@ -49,4 +46,3 @@ host-suffix, together.xyz, Ai_other
 host-suffix, trae.ai, Ai_other
 host-suffix, v0.dev, Ai_other
 host-suffix, windsurf.com, Ai_other
-host-suffix, x.ai, Ai_other

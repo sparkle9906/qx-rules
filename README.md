@@ -13,6 +13,8 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 ## Structure
 
+- `QuantumultX/Rewrite/WeatherKit.snippet` — Self-hosted Quantumult X rewrite snippet mirrored from `NSRingo/WeatherKit` `v3.3.2` (Apache-2.0, bundles under `QuantumultX/Rewrite/WeatherKit/`), served entirely via jsDelivr CDN with recommended zero-BoxJs defaults.
+  - Remember to also add `host, weather-analytics-events.apple.com, reject`, `host-suffix, tthr.apple.com, reject`, and `host, tether.edge.apple, reject` to local `[filter_local]` (Quantumult X does not auto-load `#[filter_local]` from remote rewrite snippets).
 - `QuantumultX/` — 33 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
   - Reject lists (optional / disabled by default in local config): `Hijacking`, `Privacy`, `Advertising`
   - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Cursor`, `GoogleAI`, `Grok`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)

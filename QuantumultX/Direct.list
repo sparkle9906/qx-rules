@@ -1,17 +1,8 @@
 # Direct rules for Quantumult X
-# Rules: 57
+# Rules: 34
 
 host, cdn.hockeyapp.net, Direct
 host, slife.xy-asia.com, Direct
-host-suffix, bdurl.net, Direct
-host-suffix, byteacctimg.com, Direct
-host-suffix, bytecdn.com, Direct
-host-suffix, bytecdntp.com, Direct
-host-suffix, bytedancevod.com, Direct
-host-suffix, byteeffecttos.com, Direct
-host-suffix, bytemaimg.com, Direct
-host-suffix, bytemastatic.com, Direct
-host-suffix, byteurl.cn, Direct
 host-suffix, csgo.wmsj.cn, Direct
 host-suffix, dailygn.com, Direct
 host-suffix, dl.steam.clngaa.com, Direct
@@ -19,17 +10,11 @@ host-suffix, dl.steam.ksyna.com, Direct
 host-suffix, dota2.wmsj.cn, Direct
 host-suffix, doubao.com, Direct
 host-suffix, doubaocdn.com, Direct
-host-suffix, ecombdimg.com, Direct
-host-suffix, ecombdpage.com, Direct
-host-suffix, ecombdstatic.com, Direct
 host-suffix, feelgood.cn, Direct
 host-suffix, feishu.cn, Direct
 host-suffix, fqnovelstatic.com, Direct
-host-suffix, huoshanimg.com, Direct
-host-suffix, idouyinvod.com, Direct
 host-suffix, iot-tencent.com, Direct
 host-suffix, jianying.com, Direct
-host-suffix, jinritemai.com, Direct
 host-suffix, ndcpp.com, Direct
 host-suffix, oceanengine.com, Direct
 host-suffix, qlogo.cn, Direct
@@ -41,20 +26,12 @@ host-suffix, st.dl.eccdnx.com, Direct
 host-suffix, st.dl.pinyuncloud.com, Direct
 host-suffix, starrydyn.com, Direct
 host-suffix, steamcontent.tnkjmec.com, Direct
-host-suffix, ttwebview.com, Direct
 host-suffix, ugsdk.cn, Direct
 host-suffix, volccdn.com, Direct
 host-suffix, volcengine.com, Direct
 host-suffix, volcimagex.net, Direct
 host-suffix, volcvideo.com, Direct
-host-suffix, wechatlegal.net, Direct
-host-suffix, wechatos.net, Direct
-host-suffix, wechatpay.com, Direct
-host-suffix, weixin.com, Direct
-host-suffix, weixinsxy.com, Direct
 host-suffix, wmsjsteam.com, Direct
-host-suffix, wtturl.cn, Direct
 host-suffix, yhgfb-cn-static.com, Direct
-host-suffix, zjurl.cn, Direct
 host-suffix, zoho.com, Direct
 ip-cidr, 100.64.0.0/10, Direct

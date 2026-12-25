@@ -1,10 +1,13 @@
 # Cursor rules for Quantumult X
-# Rules: 7
+# Rules: 10
 
 host-suffix, anysphere.co, Cursor
 host-suffix, anysphere.inc, Cursor
 host-suffix, cursor-cdn.com, Cursor
+host-suffix, cursor.co, Cursor
 host-suffix, cursor.com, Cursor
 host-suffix, cursor.dev, Cursor
 host-suffix, cursor.sh, Cursor
 host-suffix, cursorapi.com, Cursor
+host-suffix, workos.com, Cursor
+host-suffix, workoscdn.com, Cursor

@@ -1,14 +1,19 @@
 # AppleIntelligence rules for Quantumult X
-# Rules: 11
+# Rules: 16
 
+host, cp10.cloudflare.com, AppleIntelligence
 host, cp4.cloudflare.com, AppleIntelligence
+host-suffix, apple-relay.akamaized.net, AppleIntelligence
 host-suffix, apple-relay.apple.com, AppleIntelligence
 host-suffix, apple-relay.cloudflare.com, AppleIntelligence
 host-suffix, apple-relay.fastly-edge.com, AppleIntelligence
 host-suffix, apple-relay.mask.apple-dns.net, AppleIntelligence
 host-suffix, gspe1-ssl.ls.apple.com, AppleIntelligence
 host-suffix, guzzoni.apple.com, AppleIntelligence
+host-suffix, mask-api.icloud.com, AppleIntelligence
 host-suffix, mask-h2.icloud.com, AppleIntelligence
+host-suffix, mask-t.apple-dns.net, AppleIntelligence
 host-suffix, mask.icloud.com, AppleIntelligence
 host-suffix, smoot.apple.com, AppleIntelligence
 host-keyword, apple-relay, AppleIntelligence
+host-keyword, guzzoni, AppleIntelligence

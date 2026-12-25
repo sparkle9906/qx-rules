@@ -1,16 +1,16 @@
 # OpenAI rules for Quantumult X
-# Rules: 22
+# Rules: 23
 
-host, openai-api.arkoselabs.com, OpenAI
 host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, OpenAI
 host, openaicomproductionae4b.blob.core.windows.net, OpenAI
 host, production-openaicom-storage.azureedge.net, OpenAI
 host-suffix, ai.com, OpenAI
+host-suffix, arkoselabs.com, OpenAI
+host-suffix, challenges.cloudflare.com, OpenAI
 host-suffix, chat.com, OpenAI
 host-suffix, chatgpt.com, OpenAI
-host-suffix, chatgpt.livekit.cloud, OpenAI
-host-suffix, client-api.arkoselabs.com, OpenAI
-host-suffix, host.livekit.cloud, OpenAI
+host-suffix, featuregates.org, OpenAI
+host-suffix, livekit.cloud, OpenAI
 host-suffix, oaistatic.com, OpenAI
 host-suffix, oaiusercontent.com, OpenAI
 host-suffix, openai.com, OpenAI
@@ -18,7 +18,8 @@ host-suffix, openai.com.cdn.cloudflare.net, OpenAI
 host-suffix, openaiapi-site.azureedge.net, OpenAI
 host-suffix, openaicom.imgix.net, OpenAI
 host-suffix, sora.com, OpenAI
-host-suffix, turn.livekit.cloud, OpenAI
+host-suffix, statsigapi.net, OpenAI
+host-keyword, chatgpt, OpenAI
 host-keyword, openai, OpenAI
 ip-cidr, 24.199.123.28/32, OpenAI
 ip-cidr, 64.23.132.171/32, OpenAI

@@ -1,5 +1,5 @@
 # Google rules for Quantumult X
-# Rules: 732
+# Rules: 728
 
 host-suffix, 0emm.com, Google
 host-suffix, 1e100.net, Google
@@ -22,7 +22,6 @@ host-suffix, advertiserscommunity.com, Google
 host-suffix, adwords-community.com, Google
 host-suffix, adwords.com, Google
 host-suffix, adwordsexpress.com, Google
-host-suffix, ai.ytimg.com, Google
 host-suffix, amp.dev, Google
 host-suffix, ampproject.com, Google
 host-suffix, ampproject.net, Google
@@ -31,7 +30,6 @@ host-suffix, android.com, Google
 host-suffix, androidify.com, Google
 host-suffix, androidtv.com, Google
 host-suffix, angulardart.org, Google
-host-suffix, api.ai, Google
 host-suffix, apigee.com, Google
 host-suffix, app-measurement-cn.com, Google
 host-suffix, app-measurement.com, Google
@@ -51,9 +49,6 @@ host-suffix, baselinestudy.com, Google
 host-suffix, baselinestudy.org, Google
 host-suffix, bazel.build, Google
 host-suffix, bdn.dev, Google
-host-suffix, beacons.gvt2.com, Google
-host-suffix, beacons2.gvt2.com, Google
-host-suffix, beacons3.gvt2.com, Google
 host-suffix, beatthatquote.com, Google
 host-suffix, blink.org, Google
 host-suffix, blog.google, Google
@@ -224,7 +219,6 @@ host-suffix, g.co, Google
 host-suffix, g.dev, Google
 host-suffix, g.page, Google
 host-suffix, gateway.dev, Google
-host-suffix, gcp.gvt2.com, Google
 host-suffix, gcpnode.com, Google
 host-suffix, gcr.io, Google
 host-suffix, gerritcodereview.com, Google
@@ -238,6 +232,7 @@ host-suffix, getbumptop.com, Google
 host-suffix, getmdl.io, Google
 host-suffix, getoutline.org, Google
 host-suffix, ggoogle.com, Google
+host-suffix, ggpht.cn, Google
 host-suffix, gipscorp.com, Google
 host-suffix, gkecnapps.cn, Google
 host-suffix, globaledu.org, Google
@@ -521,12 +516,15 @@ host-suffix, gsrc.io, Google
 host-suffix, gstatic-cn.com, Google
 host-suffix, gstatic.cn, Google
 host-suffix, gstatic.com, Google
+host-suffix, gstatic.dev, Google
 host-suffix, gstaticcnapps.cn, Google
 host-suffix, gsuite.com, Google
 host-suffix, gv.com, Google
 host-suffix, gvt0.com, Google
 host-suffix, gvt1-cn.com, Google
+host-suffix, gvt1.com, Google
 host-suffix, gvt2-cn.com, Google
+host-suffix, gvt2.com, Google
 host-suffix, gvt3.com, Google
 host-suffix, gvt5.com, Google
 host-suffix, gvt6.com, Google
@@ -629,10 +627,6 @@ host-suffix, quickoffice.com, Google
 host-suffix, quiksee.com, Google
 host-suffix, recaptcha.net, Google
 host-suffix, redhotlabs.com, Google
-host-suffix, redirector.gcpcdn.gvt1.com, Google
-host-suffix, redirector.gvt1.com, Google
-host-suffix, redirector.offline-maps.gvt1.com, Google
-host-suffix, redirector.snap.gvt1.com, Google
 host-suffix, registry.google, Google
 host-suffix, revolv.com, Google
 host-suffix, ridepenguin.com, Google
@@ -642,7 +636,6 @@ host-suffix, saynow.com, Google
 host-suffix, scanservice1.qatp1.net, Google
 host-suffix, scanservice1.qcpp1.net, Google
 host-suffix, scanservice1.qpdp1.net, Google
-host-suffix, schema.org, Google
 host-suffix, schemer.com, Google
 host-suffix, screenwisetrends.com, Google
 host-suffix, screenwisetrendspanel.com, Google
@@ -665,7 +658,6 @@ host-suffix, synergyse.com, Google
 host-suffix, teachparentstech.org, Google
 host-suffix, telephony.goog, Google
 host-suffix, tensorflow.org, Google
-host-suffix, tfhub.dev, Google
 host-suffix, thecleversense.com, Google
 host-suffix, thegooglestore.com, Google
 host-suffix, thinkquarterly.co.uk, Google
@@ -689,7 +681,6 @@ host-suffix, verilylifesciences.com, Google
 host-suffix, verilystudyhub.com, Google
 host-suffix, verilystudywatch.com, Google
 host-suffix, verilystudywatch.org, Google
-host-suffix, wallet.com, Google
 host-suffix, waveprotocol.org, Google
 host-suffix, waymo.com, Google
 host-suffix, waze.com, Google
@@ -731,5 +722,10 @@ host-keyword, recaptcha, Google
 user-agent, %E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*, Google
 user-agent, *com.google.Drive*, Google
 user-agent, Google.Drive*, Google
+ip-cidr, 108.177.0.0/17, Google
+ip-cidr, 142.250.0.0/15, Google
+ip-cidr, 172.217.0.0/16, Google
 ip-cidr, 173.194.0.0/16, Google
+ip-cidr, 216.239.32.0/19, Google
+ip-cidr, 216.58.192.0/19, Google
 ip-cidr, 74.125.0.0/16, Google

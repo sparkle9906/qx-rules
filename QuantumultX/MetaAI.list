@@ -1,10 +1,12 @@
 # MetaAI rules for Quantumult X
-# Rules: 7
+# Rules: 9
 
 host-suffix, ai.meta.com, MetaAI
 host-suffix, imagine.meta.com, MetaAI
 host-suffix, llama.meta.com, MetaAI
 host-suffix, meta-ai-realtime.facebook.com, MetaAI
+host-suffix, meta-ai.com, MetaAI
 host-suffix, meta.ai, MetaAI
 host-suffix, metaaiusercontent.com, MetaAI
 host-suffix, metaaivm.com, MetaAI
+host-suffix, metademolab.com, MetaAI

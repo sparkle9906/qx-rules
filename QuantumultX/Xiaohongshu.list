@@ -1,12 +1,15 @@
 # Xiaohongshu rules for Quantumult X
-# Rules: 9
+# Rules: 12
 
 host-suffix, rednote.com, Xiaohongshu
 host-suffix, rednotecdn.com, Xiaohongshu
 host-suffix, rnote.com, Xiaohongshu
+host-suffix, xhs-cdn.com, Xiaohongshu
+host-suffix, xhs.cn, Xiaohongshu
 host-suffix, xhscdn.cn, Xiaohongshu
 host-suffix, xhscdn.com, Xiaohongshu
 host-suffix, xhscdn.net, Xiaohongshu
 host-suffix, xhslink.com, Xiaohongshu
+host-suffix, xiaohongshu.cn, Xiaohongshu
 host-suffix, xiaohongshu.com, Xiaohongshu
 host-suffix, xingin.com, Xiaohongshu

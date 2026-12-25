@@ -1,5 +1,5 @@
 # Pornhub rules for Quantumult X
-# Rules: 9
+# Rules: 11
 
 host-suffix, phncdn.com, Pornhub
 host-suffix, phprcdn.com, Pornhub
@@ -7,6 +7,8 @@ host-suffix, porhub.com, Pornhub
 host-suffix, porngub.com, Pornhub
 host-suffix, pornhub-deutsch.net, Pornhub
 host-suffix, pornhub.com, Pornhub
+host-suffix, pornhub.org, Pornhub
 host-suffix, pornhubapparel.com, Pornhub
 host-suffix, pornhubpremium.com, Pornhub
 host-suffix, pronstore.com, Pornhub
+host-suffix, thumbzilla.com, Pornhub

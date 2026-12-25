@@ -1,11 +1,15 @@
 # WeChat rules for Quantumult X
-# Rules: 26
+# Rules: 33
 
 host-suffix, finder.video.qq.com, WeChat
 host-suffix, mmbiz.qlogo.cn, WeChat
 host-suffix, mmbiz.qpic.cn, WeChat
+host-suffix, mmsns.qpic.cn, WeChat
 host-suffix, servicewechat.com, WeChat
+host-suffix, shmmsns.qpic.cn, WeChat
 host-suffix, tenpay.com, WeChat
+host-suffix, vweixinf.tc.qq.com, WeChat
+host-suffix, vweixinthumb.tc.qq.com, WeChat
 host-suffix, wechat.com, WeChat
 host-suffix, wechat.org, WeChat
 host-suffix, wechatlegal.net, WeChat
@@ -21,6 +25,9 @@ host-suffix, wx.qq.com, WeChat
 host-suffix, wx2.qq.com, WeChat
 host-suffix, wx8.qq.com, WeChat
 host-suffix, wxapp.tc.qq.com, WeChat
+host-suffix, wximg.qq.com, WeChat
+host-suffix, wxpay.qq.com, WeChat
+host-suffix, wxqcloud.qq.com.cn, WeChat
 host-suffix, wxs.qq.com, WeChat
 host-suffix, wxsnsdy.tc.qq.com, WeChat
 user-agent, MicroMessenger%20Client, WeChat

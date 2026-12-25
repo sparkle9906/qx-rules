@@ -1,5 +1,5 @@
 # Microsoft rules for Quantumult X
-# Rules: 88
+# Rules: 95
 
 host-suffix, aadrm.com, Microsoft
 host-suffix, acompli.com, Microsoft
@@ -14,9 +14,11 @@ host-suffix, azure.com, Microsoft
 host-suffix, azure.net, Microsoft
 host-suffix, azureedge.net, Microsoft
 host-suffix, azurerms.com, Microsoft
+host-suffix, azurewebsites.net, Microsoft
 host-suffix, bing.com, Microsoft
 host-suffix, bingapis.com, Microsoft
 host-suffix, clarity.ms, Microsoft
+host-suffix, cloud.microsoft, Microsoft
 host-suffix, cloudapp.net, Microsoft
 host-suffix, cloudappsecurity.com, Microsoft
 host-suffix, docs.com, Microsoft
@@ -46,6 +48,7 @@ host-suffix, mstea.ms, Microsoft
 host-suffix, o365weve.com, Microsoft
 host-suffix, oaspapps.com, Microsoft
 host-suffix, office.com, Microsoft
+host-suffix, office.microsoft, Microsoft
 host-suffix, office.net, Microsoft
 host-suffix, office365.com, Microsoft
 host-suffix, officeppe.net, Microsoft
@@ -61,11 +64,13 @@ host-suffix, public-trust.com, Microsoft
 host-suffix, sfbassets.com, Microsoft
 host-suffix, sfx.ms, Microsoft
 host-suffix, sharepoint.com, Microsoft
+host-suffix, sharepoint.us, Microsoft
 host-suffix, sharepointonline.com, Microsoft
 host-suffix, skype.com, Microsoft
 host-suffix, skypeassets.com, Microsoft
 host-suffix, skypeforbusiness.com, Microsoft
 host-suffix, staffhub.ms, Microsoft
+host-suffix, static.microsoft, Microsoft
 host-suffix, svc.ms, Microsoft
 host-suffix, sway-cdn.com, Microsoft
 host-suffix, sway-extensions.com, Microsoft
@@ -74,6 +79,8 @@ host-suffix, trafficmanager.net, Microsoft
 host-suffix, uservoice.com, Microsoft
 host-suffix, virtualearth.net, Microsoft
 host-suffix, visualstudio.com, Microsoft
+host-suffix, visualstudio.net, Microsoft
+host-suffix, vsassets.io, Microsoft
 host-suffix, vscode.dev, Microsoft
 host-suffix, windows-ppe.net, Microsoft
 host-suffix, windows.com, Microsoft

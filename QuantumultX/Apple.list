@@ -1,5 +1,5 @@
 # Apple rules for Quantumult X
-# Rules: 1614
+# Rules: 1544
 
 host, apple-events.akamaized.net, Apple
 host, appleworldwidedeveloper.hb-api.omtrdc.net, Apple
@@ -62,7 +62,6 @@ host-suffix, airtunes.com, Apple
 host-suffix, airtunes.info, Apple
 host-suffix, airtunes.net, Apple
 host-suffix, ajtalk.com, Apple
-host-suffix, akadns.net, Apple
 host-suffix, albeats.com, Apple
 host-suffix, alchemysynth.com, Apple
 host-suffix, annstores.net, Apple
@@ -80,32 +79,24 @@ host-suffix, appl.com, Apple
 host-suffix, appl4e.com, Apple
 host-suffix, appla.com, Apple
 host-suffix, appldnld.apple.com.edgesuite.net, Apple
-host-suffix, apple-appstore.cn, Apple
 host-suffix, apple-cloudkit.com, Apple
 host-suffix, apple-darwin.com, Apple
 host-suffix, apple-darwin.net, Apple
 host-suffix, apple-darwin.org, Apple
-host-suffix, apple-dns.cn, Apple
 host-suffix, apple-dns.com, Apple
-host-suffix, apple-dns.com.cn, Apple
 host-suffix, apple-dns.net, Apple
 host-suffix, apple-enews.com, Apple
 host-suffix, apple-expo.com, Apple
 host-suffix, apple-expo.eu, Apple
 host-suffix, apple-hk.com, Apple
-host-suffix, apple-ibooks.cn, Apple
-host-suffix, apple-icloud.cn, Apple
 host-suffix, apple-imac.com, Apple
 host-suffix, apple-inc.net, Apple
-host-suffix, apple-itunes.cn, Apple
 host-suffix, apple-livephotoskit.com, Apple
 host-suffix, apple-mapkit.com, Apple
-host-suffix, apple-maps.cn, Apple
 host-suffix, apple-online.com, Apple
 host-suffix, apple-pay.com, Apple
 host-suffix, apple-pay.rs, Apple
 host-suffix, apple-pay.wang, Apple
-host-suffix, apple-store.cn, Apple
 host-suffix, apple-store.net, Apple
 host-suffix, apple-store.wang, Apple
 host-suffix, apple-usa.net, Apple
@@ -119,7 +110,6 @@ host-suffix, apple.ca, Apple
 host-suffix, apple.ch, Apple
 host-suffix, apple.cl, Apple
 host-suffix, apple.cm, Apple
-host-suffix, apple.cn, Apple
 host-suffix, apple.co, Apple
 host-suffix, apple.co.cr, Apple
 host-suffix, apple.co.hu, Apple
@@ -210,7 +200,6 @@ host-suffix, apple.xyz, Apple
 host-suffix, appleaccount.net, Apple
 host-suffix, appleafrica.com, Apple
 host-suffix, appleantilles.com, Apple
-host-suffix, appleappstore.cn, Apple
 host-suffix, appleappstore.net, Apple
 host-suffix, appleappstore.tv, Apple
 host-suffix, appleaustralia.com, Apple
@@ -226,19 +215,15 @@ host-suffix, applecare.hamburg, Apple
 host-suffix, applecare.wang, Apple
 host-suffix, applecentar.co.rs, Apple
 host-suffix, applecentar.rs, Apple
-host-suffix, applecenter.cn, Apple
-host-suffix, applecenter.com.cn, Apple
 host-suffix, applecentre.com.au, Apple
 host-suffix, applecentre.info, Apple
 host-suffix, appleclassicipod.com, Apple
 host-suffix, appleclub.com.hk, Apple
 host-suffix, applecom.com, Apple
 host-suffix, applecomputer-imac.com, Apple
-host-suffix, applecomputer.cn, Apple
 host-suffix, applecomputer.co.in, Apple
 host-suffix, applecomputer.co.nz, Apple
 host-suffix, applecomputer.com, Apple
-host-suffix, applecomputer.com.cn, Apple
 host-suffix, applecomputer.com.hk, Apple
 host-suffix, applecomputer.com.tw, Apple
 host-suffix, applecomputer.hu, Apple
@@ -249,8 +234,6 @@ host-suffix, applecomputers.co.nz, Apple
 host-suffix, applecoronavirus.com, Apple
 host-suffix, appledarwin.com, Apple
 host-suffix, appledarwin.net, Apple
-host-suffix, appledns.cn, Apple
-host-suffix, appledns.com.cn, Apple
 host-suffix, appleenews.com, Apple
 host-suffix, appleexpo.eu, Apple
 host-suffix, appleexpo.info, Apple
@@ -261,7 +244,6 @@ host-suffix, applefinalcutproworld.net, Apple
 host-suffix, applefinalcutproworld.org, Apple
 host-suffix, applehongkong.com, Apple
 host-suffix, applehongkong.com.hk, Apple
-host-suffix, appleicloud.cn, Apple
 host-suffix, appleid-applemx.com, Apple
 host-suffix, appleid-applemx.us, Apple
 host-suffix, appleid-iclou.com, Apple
@@ -319,15 +301,11 @@ host-suffix, applepay.info, Apple
 host-suffix, applepay.jp, Apple
 host-suffix, applepay.rs, Apple
 host-suffix, applepay.tv, Apple
-host-suffix, applepaycash.cn, Apple
-host-suffix, applepaycash.com.cn, Apple
 host-suffix, applepaycash.net, Apple
 host-suffix, applepaycash.tv, Apple
 host-suffix, applepaymerchantsupplies.info, Apple
 host-suffix, applepaysupplies.berlin, Apple
-host-suffix, applepaysupplies.cn, Apple
 host-suffix, applepaysupplies.com, Apple
-host-suffix, applepaysupplies.com.cn, Apple
 host-suffix, applepaysupplies.info, Apple
 host-suffix, applepaysupplies.net, Apple
 host-suffix, applepaysupplies.tv, Apple
@@ -343,13 +321,11 @@ host-suffix, applescreensavers.com, Apple
 host-suffix, applescript.info, Apple
 host-suffix, appleshare.info, Apple
 host-suffix, appleshop.co.uk, Apple
-host-suffix, applesiri.cn, Apple
 host-suffix, applestor.com, Apple
 host-suffix, applestore.bg, Apple
 host-suffix, applestore.cc, Apple
 host-suffix, applestore.ch, Apple
 host-suffix, applestore.cm, Apple
-host-suffix, applestore.cn, Apple
 host-suffix, applestore.co.hu, Apple
 host-suffix, applestore.co.jp, Apple
 host-suffix, applestore.co.ug, Apple
@@ -357,7 +333,6 @@ host-suffix, applestore.co.uk, Apple
 host-suffix, applestore.com, Apple
 host-suffix, applestore.com.au, Apple
 host-suffix, applestore.com.bn, Apple
-host-suffix, applestore.com.cn, Apple
 host-suffix, applestore.com.ee, Apple
 host-suffix, applestore.com.eg, Apple
 host-suffix, applestore.com.gr, Apple
@@ -391,8 +366,6 @@ host-suffix, appletips.net, Apple
 host-suffix, appletv.com, Apple
 host-suffix, appletv.fr, Apple
 host-suffix, appletv.wang, Apple
-host-suffix, appletv4.cn, Apple
-host-suffix, appletv4.com.cn, Apple
 host-suffix, appletvapp.apple, Apple
 host-suffix, applewallet.com, Apple
 host-suffix, applewallet.tv, Apple
@@ -417,7 +390,6 @@ host-suffix, appstore.com, Apple
 host-suffix, appstore.hk, Apple
 host-suffix, appstore.my, Apple
 host-suffix, appstore.ph, Apple
-host-suffix, appstoreapple.cn, Apple
 host-suffix, appule.com, Apple
 host-suffix, appye.com, Apple
 host-suffix, apyle.com, Apple
@@ -462,12 +434,8 @@ host-suffix, beats-sale.com, Apple
 host-suffix, beats-seller.com, Apple
 host-suffix, beats-soaho.com, Apple
 host-suffix, beats1.cc, Apple
-host-suffix, beats1.cn, Apple
-host-suffix, beats1.com.cn, Apple
 host-suffix, beats1.tv, Apple
 host-suffix, beats123.com, Apple
-host-suffix, beats2.com.cn, Apple
-host-suffix, beats4.cn, Apple
 host-suffix, beats4.net, Apple
 host-suffix, beats4outlets.com, Apple
 host-suffix, beats4salecheap.com, Apple
@@ -511,7 +479,6 @@ host-suffix, beatsbydre-store.com, Apple
 host-suffix, beatsbydre-studio.com, Apple
 host-suffix, beatsbydre-us.com, Apple
 host-suffix, beatsbydre.com, Apple
-host-suffix, beatsbydre.com.cn, Apple
 host-suffix, beatsbydre.jp, Apple
 host-suffix, beatsbydre2081.com, Apple
 host-suffix, beatsbydre411.com, Apple
@@ -638,7 +605,6 @@ host-suffix, beatsdreus.com, Apple
 host-suffix, beatsearbudsheadphoness.com, Apple
 host-suffix, beatselectronic.net, Apple
 host-suffix, beatselectronics.com, Apple
-host-suffix, beatsep.cn, Apple
 host-suffix, beatsep.com, Apple
 host-suffix, beatsep.net, Apple
 host-suffix, beatsfacstore.com, Apple
@@ -761,7 +727,6 @@ host-suffix, cdn-apple-mapkit.com, Apple
 host-suffix, cdn-apple.com, Apple
 host-suffix, cheap-beats-by-dre.net, Apple
 host-suffix, cheap-beatsbydre.com, Apple
-host-suffix, cheapbagshoes.com, Apple
 host-suffix, cheapbeats.us, Apple
 host-suffix, cheapbeats365.com, Apple
 host-suffix, cheapbeats4sale.net, Apple
@@ -813,7 +778,6 @@ host-suffix, cheapwireless04.com, Apple
 host-suffix, cheapwirelessbeats.com, Apple
 host-suffix, cheerwholesale.us, Apple
 host-suffix, chihair-straightener.com, Apple
-host-suffix, chinaclothesstore.com, Apple
 host-suffix, chomp.com, Apple
 host-suffix, ciattackers.com, Apple
 host-suffix, cmhalq.com, Apple
@@ -853,12 +817,10 @@ host-suffix, desktopmovies.org, Apple
 host-suffix, detaliczny.com, Apple
 host-suffix, developer-advisor.com, Apple
 host-suffix, device-manager.us, Apple
-host-suffix, digicert.com, Apple
 host-suffix, digitalhub.com, Apple
 host-suffix, discountbeatsbydre-us.com, Apple
 host-suffix, discountbeatsstore.com, Apple
 host-suffix, discussionsapple.com, Apple
-host-suffix, dispatcher.is.autonavi.com, Apple
 host-suffix, dkbeatsbydre.com, Apple
 host-suffix, dl-iphone.com, Apple
 host-suffix, dot-mac.de, Apple
@@ -926,7 +888,6 @@ host-suffix, earphonescheapest.com, Apple
 host-suffix, earpod.net, Apple
 host-suffix, ebookforipad.com, Apple
 host-suffix, ebuyheadphones.com, Apple
-host-suffix, ecgapp.com.cn, Apple
 host-suffix, ecgapp.net, Apple
 host-suffix, edu-research.org, Apple
 host-suffix, emac.co.in, Apple
@@ -939,9 +900,7 @@ host-suffix, eworld.com, Apple
 host-suffix, faceid99.com, Apple
 host-suffix, faceid99.net, Apple
 host-suffix, faceidglobal.com, Apple
-host-suffix, faceshift.cn, Apple
 host-suffix, facetime.net, Apple
-host-suffix, famosascalvas.com, Apple
 host-suffix, finalcutpro.com, Apple
 host-suffix, find-apple.com, Apple
 host-suffix, findmybeats.com, Apple
@@ -963,7 +922,6 @@ host-suffix, gmnetworks.net, Apple
 host-suffix, gobeatsye.com, Apple
 host-suffix, gobuyonlinestore.net, Apple
 host-suffix, goodsdunk.net, Apple
-host-suffix, gsp4-cn.ls.apple.com.edgekey.net, Apple
 host-suffix, headphonepubs.com, Apple
 host-suffix, headphones-cool.com, Apple
 host-suffix, headphones-dre.com, Apple
@@ -985,7 +943,6 @@ host-suffix, highbolt.net, Apple
 host-suffix, highdefinitionbeatsbydre.com, Apple
 host-suffix, hipaa6020.com, Apple
 host-suffix, hipzoom.net, Apple
-host-suffix, homepod.cn, Apple
 host-suffix, honawalaan.com, Apple
 host-suffix, hopstop.tv, Apple
 host-suffix, hotbeatsonsale.com, Apple
@@ -1004,9 +961,7 @@ host-suffix, ibook.net, Apple
 host-suffix, ibookpartner.com, Apple
 host-suffix, ibooksauthor.com, Apple
 host-suffix, ichat.co.in, Apple
-host-suffix, icloud-apple.cn, Apple
 host-suffix, icloud-content.com, Apple
-host-suffix, icloud-content.com.cn, Apple
 host-suffix, icloud-isupport.com, Apple
 host-suffix, icloud-sandbox.com, Apple
 host-suffix, icloud.ch, Apple
@@ -1020,7 +975,6 @@ host-suffix, icloud.ie, Apple
 host-suffix, icloud.is, Apple
 host-suffix, icloud.jp, Apple
 host-suffix, icloud.lv, Apple
-host-suffix, icloud.net.cn, Apple
 host-suffix, icloud.om, Apple
 host-suffix, icloud.org, Apple
 host-suffix, icloud.pt, Apple
@@ -1030,7 +984,6 @@ host-suffix, icloud.si, Apple
 host-suffix, icloud.sk, Apple
 host-suffix, icloud.vn, Apple
 host-suffix, icloudads.net, Apple
-host-suffix, icloudapple.cn, Apple
 host-suffix, icloudbox.net, Apple
 host-suffix, icloudbrowser.net, Apple
 host-suffix, icloude.com, Apple
@@ -1074,7 +1027,6 @@ host-suffix, imoviegallery.com, Apple
 host-suffix, imoviestage.com, Apple
 host-suffix, incentivetravelgifts.com, Apple
 host-suffix, indiaipad.com, Apple
-host-suffix, insidear.cn, Apple
 host-suffix, insidemacintosh.com, Apple
 host-suffix, ioffergift.com, Apple
 host-suffix, ios-icloud.com, Apple
@@ -1100,7 +1052,6 @@ host-suffix, ipadmini.com.lk, Apple
 host-suffix, ipadmini.lk, Apple
 host-suffix, ipadpro.buzz, Apple
 host-suffix, iphine.com, Apple
-host-suffix, iphone-8.com.cn, Apple
 host-suffix, iphone-cd.com, Apple
 host-suffix, iphone-cn.com, Apple
 host-suffix, iphone-sh.com, Apple
@@ -1158,7 +1109,6 @@ host-suffix, ipod.co.uk, Apple
 host-suffix, ipod.co.za, Apple
 host-suffix, ipod.com, Apple
 host-suffix, ipod.com.au, Apple
-host-suffix, ipod.com.cn, Apple
 host-suffix, ipod.com.fr, Apple
 host-suffix, ipod.com.hk, Apple
 host-suffix, ipod.com.sg, Apple
@@ -1190,13 +1140,11 @@ host-suffix, ipodtouch.co, Apple
 host-suffix, ipodtouch.com, Apple
 host-suffix, ipple.com, Apple
 host-suffix, ischool.com, Apple
-host-suffix, islamiccenterofnewlondon.com, Apple
 host-suffix, italiabeatsbydrdre.com, Apple
 host-suffix, itools.info, Apple
 host-suffix, itun.es, Apple
 host-suffix, itunbes.com, Apple
 host-suffix, ituneas.com, Apple
-host-suffix, itunes-apple.cn, Apple
 host-suffix, itunes-radio.net, Apple
 host-suffix, itunes.ca, Apple
 host-suffix, itunes.co, Apple
@@ -1209,7 +1157,6 @@ host-suffix, itunes.org, Apple
 host-suffix, itunes.rio, Apple
 host-suffix, itunes.us, Apple
 host-suffix, itunes12days.com, Apple
-host-suffix, itunesapple.cn, Apple
 host-suffix, itunesessentials.com, Apple
 host-suffix, itunesfestivals.com, Apple
 host-suffix, itunesiradio.com, Apple
@@ -1217,9 +1164,7 @@ host-suffix, ituneslatino.com, Apple
 host-suffix, ituneslogin.net, Apple
 host-suffix, itunesmatch.com, Apple
 host-suffix, itunesparty.com, Apple
-host-suffix, itunesradio.cn, Apple
 host-suffix, itunesradio.com, Apple
-host-suffix, itunesradio.com.cn, Apple
 host-suffix, itunesradio.rio, Apple
 host-suffix, itunesradio.tv, Apple
 host-suffix, itunesradio.tw, Apple
@@ -1240,8 +1185,6 @@ host-suffix, latticedata.com, Apple
 host-suffix, launchpad.wang, Apple
 host-suffix, leecountytimes.com, Apple
 host-suffix, lexuemei.com, Apple
-host-suffix, livephotos.cn, Apple
-host-suffix, livephotos.com.cn, Apple
 host-suffix, livephotos.tv, Apple
 host-suffix, lojaiphone.com.br, Apple
 host-suffix, lovebeatsdr.com, Apple
@@ -1260,12 +1203,10 @@ host-suffix, macbook.co, Apple
 host-suffix, macbook.hk, Apple
 host-suffix, macbook.tw, Apple
 host-suffix, macbook.wang, Apple
-host-suffix, macbookair.cn, Apple
 host-suffix, macbookair.co.kr, Apple
 host-suffix, macbookair.co.uk, Apple
 host-suffix, macbookair.com, Apple
 host-suffix, macbookair.com.au, Apple
-host-suffix, macbookair.com.cn, Apple
 host-suffix, macbookair.com.es, Apple
 host-suffix, macbookair.es, Apple
 host-suffix, macbookair.hk, Apple
@@ -1395,7 +1336,6 @@ host-suffix, newmonsterbeatsheadphones.com, Apple
 host-suffix, newschristmasshopping.com, Apple
 host-suffix, newton.com, Apple
 host-suffix, next.com, Apple
-host-suffix, nflhotsalejerseys.com, Apple
 host-suffix, nicesshop.net, Apple
 host-suffix, offerairjordanlebron.com, Apple
 host-suffix, officialbeatsbydreshop.com, Apple
@@ -1441,8 +1381,6 @@ host-suffix, reform-apple.com, Apple
 host-suffix, repsneakermall.com, Apple
 host-suffix, repswing.com, Apple
 host-suffix, researchandcare.org, Apple
-host-suffix, researchkit.cn, Apple
-host-suffix, researchkit.com.cn, Apple
 host-suffix, researchkit.hk, Apple
 host-suffix, researchkit.net, Apple
 host-suffix, researchkit.org, Apple
@@ -1450,7 +1388,6 @@ host-suffix, researchkit.tv, Apple
 host-suffix, safebrowsing.apple, Apple
 host-suffix, salebeatslasteststyle4you.com, Apple
 host-suffix, saleblackfridaydrebeats.com, Apple
-host-suffix, salecheaphandbags.com, Apple
 host-suffix, samebags.com, Apple
 host-suffix, sanvaras.com, Apple
 host-suffix, scnshop.cc, Apple
@@ -1487,8 +1424,6 @@ host-suffix, supplybestjerseys.com, Apple
 host-suffix, sustainthesound.com, Apple
 host-suffix, sverigebeatsbydrdre.com, Apple
 host-suffix, swift.org, Apple
-host-suffix, swiftui.cn, Apple
-host-suffix, swiftui.com.cn, Apple
 host-suffix, szcheapmonsterheadphones.com, Apple
 host-suffix, szwinnertechnology.com, Apple
 host-suffix, takegoto.com, Apple
@@ -1532,7 +1467,6 @@ host-suffix, wholesale-exporter1.com, Apple
 host-suffix, wholesalediscountpurses.com, Apple
 host-suffix, wholesalefine.com, Apple
 host-suffix, wholesaleonlinemart.com, Apple
-host-suffix, worldcoinpay.com, Apple
 host-suffix, wpewebkit.org, Apple
 host-suffix, wuxiapple.com, Apple
 host-suffix, wwapple.net, Apple
@@ -1546,15 +1480,12 @@ host-suffix, wwwipodlounge.com, Apple
 host-suffix, wwwitunes.com, Apple
 host-suffix, wwwlapple.com, Apple
 host-suffix, wwwmacbookair.com, Apple
-host-suffix, xn--czrs0t4phtr3a.cn, Apple
-host-suffix, xn--fiqs8sxootzz.cn, Apple
 host-suffix, xn--fiqs8sxootzz.xn--hxt814e, Apple
 host-suffix, xn--gtvq61aiijy0b.xn--hxt814e, Apple
 host-suffix, xn--gtvz22d.wang, Apple
 host-suffix, xn--gtvz22d.xn--hxt814e, Apple
 host-suffix, xn--hxtr4rozx.xn--czr694b, Apple
 host-suffix, xn--kput3imi374g.xn--hxt814e, Apple
-host-suffix, xn--ohq11k7pl25iyo8a.cn, Apple
 host-suffix, xn--ruq8a011kt6y.xn--hxt814e, Apple
 host-suffix, yourmonsterbeats.com, Apple
 host-keyword, apple-support.akadns.net, Apple
@@ -1564,7 +1495,6 @@ host-keyword, buy.itunes.apple.com, Apple
 host-keyword, icloud.com.akadns.net, Apple
 host-keyword, smp-device, Apple
 host-keyword, testflight, Apple
-host-wildcard, *-content.icloud.com.cn, Apple
 host-wildcard, apple.*, Apple
 host-wildcard, apple.com.*, Apple
 host-wildcard, appleworldwidedeveloper.*.net, Apple

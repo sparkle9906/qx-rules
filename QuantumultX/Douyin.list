@@ -1,7 +1,8 @@
 # Douyin rules for Quantumult X
-# Rules: 63
+# Rules: 66
 
 host-suffix, amemv.com, Douyin
+host-suffix, aweme.cn, Douyin
 host-suffix, bdurl.net, Douyin
 host-suffix, byteacctimg.com, Douyin
 host-suffix, bytecdn.com, Douyin
@@ -23,7 +24,6 @@ host-suffix, bytegoofy.com, Douyin
 host-suffix, bytegslb.com, Douyin
 host-suffix, bytehwm.com, Douyin
 host-suffix, byteimg.com, Douyin
-host-suffix, byteintl.net, Douyin
 host-suffix, bytelb.net, Douyin
 host-suffix, bytemaimg.com, Douyin
 host-suffix, bytemastatic.com, Douyin
@@ -31,6 +31,7 @@ host-suffix, bytescm.com, Douyin
 host-suffix, bytetcc.com, Douyin
 host-suffix, bytetos.com, Douyin
 host-suffix, byteurl.cn, Douyin
+host-suffix, bytevcloudapi.com, Douyin
 host-suffix, bytexservice.com, Douyin
 host-suffix, ctobsnssdk.com, Douyin
 host-suffix, douyin.com, Douyin
@@ -42,6 +43,7 @@ host-suffix, douyinliving.com, Douyin
 host-suffix, douyinpay.com, Douyin
 host-suffix, douyinpic.com, Douyin
 host-suffix, douyinstatic.com, Douyin
+host-suffix, douyinvod.cn, Douyin
 host-suffix, douyinvod.com, Douyin
 host-suffix, ecombdapi.com, Douyin
 host-suffix, ecombdimg.com, Douyin
@@ -51,9 +53,10 @@ host-suffix, huoshan.com, Douyin
 host-suffix, huoshanimg.com, Douyin
 host-suffix, huoshanstatic.com, Douyin
 host-suffix, huoshanzhibo.com, Douyin
-host-suffix, ibytedapm.com, Douyin
 host-suffix, idouyinvod.com, Douyin
 host-suffix, iesdouyin.com, Douyin
+host-suffix, ixigua.com, Douyin
+host-suffix, ixiguavideo.com, Douyin
 host-suffix, jinritemai.com, Douyin
 host-suffix, pstatp.com, Douyin
 host-suffix, snssdk.com, Douyin

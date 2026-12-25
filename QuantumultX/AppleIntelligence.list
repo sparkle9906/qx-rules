@@ -1,8 +1,10 @@
 # AppleIntelligence rules for Quantumult X
-# Rules: 16
+# Rules: 21
 
 host, cp10.cloudflare.com, AppleIntelligence
 host, cp4.cloudflare.com, AppleIntelligence
+host-suffix, apple-relay-ohttp.cloudflare.com, AppleIntelligence
+host-suffix, apple-relay-ohttp.fastly-edge.com, AppleIntelligence
 host-suffix, apple-relay.akamaized.net, AppleIntelligence
 host-suffix, apple-relay.apple.com, AppleIntelligence
 host-suffix, apple-relay.cloudflare.com, AppleIntelligence
@@ -17,3 +19,6 @@ host-suffix, mask.icloud.com, AppleIntelligence
 host-suffix, smoot.apple.com, AppleIntelligence
 host-keyword, apple-relay, AppleIntelligence
 host-keyword, guzzoni, AppleIntelligence
+host-wildcard, cp*.cloudflare.com, AppleIntelligence
+host-wildcard, ohttp-relay*.cloudflare.com, AppleIntelligence
+host-wildcard, ohttp-relay*.fastly-edge.com, AppleIntelligence

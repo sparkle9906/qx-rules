@@ -1,7 +1,6 @@
 # Claude rules for Quantumult X
-# Rules: 10
+# Rules: 9
 
-host, cdn.usefathom.com, Claude
 host, servd-anthropic-website.b-cdn.net, Claude
 host-suffix, anthropic.com, Claude
 host-suffix, clau.de, Claude

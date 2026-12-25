@@ -1,14 +1,18 @@
 # FANZA rules for Quantumult X
-# Rules: 16
+# Rules: 20
 
 host-suffix, api-p.videomarket.jp, FANZA
+host-suffix, dmm-cdn.com, FANZA
 host-suffix, dmm-corp.com, FANZA
 host-suffix, dmm-extension.com, FANZA
+host-suffix, dmm-p.com, FANZA
 host-suffix, dmm-tv.com, FANZA
 host-suffix, dmm.co.jp, FANZA
 host-suffix, dmm.com, FANZA
 host-suffix, dmm.hk, FANZA
+host-suffix, dmm.jp, FANZA
 host-suffix, dmmapis.com, FANZA
+host-suffix, dmmcloud.com, FANZA
 host-suffix, dmmgames.com, FANZA
 host-suffix, dmmrex.com, FANZA
 host-suffix, fanza.co.jp, FANZA

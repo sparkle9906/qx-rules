@@ -1,11 +1,8 @@
 # Youtube rules for Quantumult X
-# Rules: 185
+# Rules: 182
 
-host-suffix, ggpht.cn, Youtube
 host-suffix, ggpht.com, Youtube
 host-suffix, googlevideo.com, Youtube
-host-suffix, gvt1.com, Youtube
-host-suffix, gvt2.com, Youtube
 host-suffix, video.google.com, Youtube
 host-suffix, wide-youtube.l.google.com, Youtube
 host-suffix, withyoutube.com, Youtube

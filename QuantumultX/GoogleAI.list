@@ -1,5 +1,5 @@
 # GoogleAI rules for Quantumult X
-# Rules: 55
+# Rules: 69
 
 host, antigravity-cli-auto-updater-974169037036.us-central1.run.app, GoogleAI
 host, antigravity-hub-auto-updater-974169037036.us-central1.run.app, GoogleAI
@@ -13,8 +13,10 @@ host-suffix, alkalicore-pa.clients6.google.com, GoogleAI
 host-suffix, alkalimakersuite-pa.clients6.google.com, GoogleAI
 host-suffix, antigravity-pa.googleapis.com, GoogleAI
 host-suffix, antigravity-unleash.goog, GoogleAI
+host-suffix, antigravity.dev, GoogleAI
 host-suffix, antigravity.google, GoogleAI
 host-suffix, antigravity.google.com, GoogleAI
+host-suffix, api.ai, GoogleAI
 host-suffix, appsgenaiserver-pa.clients6.google.com, GoogleAI
 host-suffix, appsgenaiserver-pa.googleapis.com, GoogleAI
 host-suffix, autopush-cloudcode-pa.sandbox.googleapis.com, GoogleAI
@@ -24,10 +26,12 @@ host-suffix, c2paregistration.pa.googleapis.com, GoogleAI
 host-suffix, cloudaicompanion.googleapis.com, GoogleAI
 host-suffix, cloudcode-pa.clients6.google.com, GoogleAI
 host-suffix, cloudcode-pa.googleapis.com, GoogleAI
+host-suffix, codeassist.google.com, GoogleAI
 host-suffix, daily-cloudcode-pa.googleapis.com, GoogleAI
 host-suffix, daily-cloudcode-pa.sandbox.googleapis.com, GoogleAI
 host-suffix, deepmind.com, GoogleAI
 host-suffix, deepmind.google, GoogleAI
+host-suffix, flow.google, GoogleAI
 host-suffix, geller-pa.googleapis.com, GoogleAI
 host-suffix, gemini-pa.googleapis.com, GoogleAI
 host-suffix, gemini.google, GoogleAI
@@ -37,22 +41,32 @@ host-suffix, geminiweb-pa.clients.google.com, GoogleAI
 host-suffix, geminiweb-pa.clients6.google.com, GoogleAI
 host-suffix, generativelanguage.googleapis.com, GoogleAI
 host-suffix, gmailmcp.googleapis.com, GoogleAI
+host-suffix, imagen.google, GoogleAI
 host-suffix, jetski-webchannel.googleapis.com, GoogleAI
 host-suffix, jules.google, GoogleAI
 host-suffix, jules.google.com, GoogleAI
 host-suffix, labs.google, GoogleAI
+host-suffix, labs.google.com, GoogleAI
 host-suffix, makersuite.google.com, GoogleAI
+host-suffix, mariner.google, GoogleAI
 host-suffix, notebooklm-pa.clients6.google.com, GoogleAI
 host-suffix, notebooklm-pa.googleapis.com, GoogleAI
 host-suffix, notebooklm.google, GoogleAI
 host-suffix, notebooklm.google.com, GoogleAI
+host-suffix, opal.google, GoogleAI
 host-suffix, opal.withgoogle.com, GoogleAI
+host-suffix, pomelli.google, GoogleAI
 host-suffix, proactivebackend-pa.googleapis.com, GoogleAI
 host-suffix, robinfrontend-pa.googleapis.com, GoogleAI
 host-suffix, signaler-pa.clients6.google.com, GoogleAI
 host-suffix, signaler-pa.googleapis.com, GoogleAI
 host-suffix, staging-cloudcode-pa.sandbox.googleapis.com, GoogleAI
 host-suffix, stitch.withgoogle.com, GoogleAI
+host-suffix, tfhub.dev, GoogleAI
+host-suffix, veo.google, GoogleAI
+host-suffix, vertexai.googleapis.com, GoogleAI
 host-suffix, waa-pa.clients6.google.com, GoogleAI
 host-suffix, webchannel-alkalimakersuite-pa.clients6.google.com, GoogleAI
+host-suffix, whisk.google, GoogleAI
 host-keyword, antigravity, GoogleAI
+host-wildcard, *-aiplatform.googleapis.com, GoogleAI

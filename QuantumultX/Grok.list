@@ -1,7 +1,8 @@
 # Grok rules for Quantumult X
-# Rules: 4
+# Rules: 5
 
 host-suffix, grok.com, Grok
 host-suffix, grok.x.com, Grok
 host-suffix, grokusercontent.com, Grok
 host-suffix, x.ai, Grok
+host-suffix, xai.com, Grok

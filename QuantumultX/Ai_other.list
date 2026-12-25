@@ -1,5 +1,5 @@
 # Ai_other rules for Quantumult X
-# Rules: 81
+# Rules: 77
 
 host-suffix, ai.google.dev, Ai_other
 host-suffix, aisandbox-pa.googleapis.com, Ai_other
@@ -52,10 +52,6 @@ host-suffix, labs.google, Ai_other
 host-suffix, makersuite.google.com, Ai_other
 host-suffix, manus.ai, Ai_other
 host-suffix, manus.im, Ai_other
-host-suffix, meta-ai-realtime.facebook.com, Ai_other
-host-suffix, meta.ai, Ai_other
-host-suffix, metaaiusercontent.com, Ai_other
-host-suffix, metaaivm.com, Ai_other
 host-suffix, midjourney.com, Ai_other
 host-suffix, mistral.ai, Ai_other
 host-suffix, muse.ai, Ai_other

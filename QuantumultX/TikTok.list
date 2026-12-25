@@ -1,5 +1,5 @@
 # TikTok rules for Quantumult X
-# Rules: 32
+# Rules: 35
 
 host, lf16-effectcdn.byteeffecttos-g.com, TikTok
 host, lf16-pkgcdn.pitaya-clientai.com, TikTok
@@ -22,14 +22,17 @@ host-suffix, musical.ly, TikTok
 host-suffix, sgpstatp.com, TikTok
 host-suffix, tik-tokapi.com, TikTok
 host-suffix, tiktok.com, TikTok
+host-suffix, tiktokcdn-eu.com, TikTok
 host-suffix, tiktokcdn-us.com, TikTok
 host-suffix, tiktokcdn.com, TikTok
 host-suffix, tiktokd.net, TikTok
 host-suffix, tiktokd.org, TikTok
 host-suffix, tiktokmusic.app, TikTok
+host-suffix, tiktokrow-cdn.com, TikTok
 host-suffix, tiktokv.com, TikTok
 host-suffix, tiktokv.us, TikTok
 host-suffix, trae.ai, TikTok
+host-suffix, ttwstatic.com, TikTok
 host-keyword, musical.ly, TikTok
 host-keyword, tiktok, TikTok
 user-agent, TikTok*, TikTok

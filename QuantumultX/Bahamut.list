@@ -1,9 +1,0 @@
-# Bahamut rules for Quantumult X
-# Rules: 6
-
-host, bahamut.akamaized.net, Bahamut
-host-suffix, bahamut.com.tw, Bahamut
-host-suffix, gamer.com.tw, Bahamut
-host-suffix, hinet.net, Bahamut
-host-suffix, viblast.com, Bahamut
-user-agent, Anime*, Bahamut

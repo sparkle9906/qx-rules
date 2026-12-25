@@ -13,26 +13,23 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 ## Structure
 
-- `QuantumultX/` — 42 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
+- `QuantumultX/` — 30 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
   - Reject lists (optional / disabled by default in local config): `Hijacking`, `Privacy`, `Advertising`
-  - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Perplexity`, `Cursor`, `Ai_other`
-  - Streaming & Media: `Bilibili`, `Netflix`, `PrimeVideo`, `Spotify`, `TikTok`, `Disney`, `Youtube`, `Abema`, `BBC`, `Bahamut`, `HBO`, `Twitch`, `Pornhub`
-  - Social & Tools: `Facebook`, `Line`, `Linkedin`, `Whatsapp`, `Telegram`, `Reddit`, `Instagram`, `Twitter`, `Discord`, `Steam`, `Paypal`, `PikPak`, `Other`
-  - Tech Giants & China Direct: `Apple_cn`, `Apple`, `Microsoft_cn`, `Microsoft`, `Google`, `Direct`, `China`
+  - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Perplexity`, `Cursor`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)
+  - Streaming & Media: `Bilibili`, `Netflix`, `TikTok`, `Youtube`, `Pornhub`
+  - Social & Meta Ecosystem: `Facebook`, `Line`, `Whatsapp`, `Telegram`, `Reddit`, `Instagram` (includes Threads), `Twitter`
+  - Tech Giants & General: `Apple_cn`, `Apple`, `Microsoft_cn`, `Microsoft`, `Google`, `Other` (consolidates `PrimeVideo`, `Spotify`, `Disney`, `Abema`, `BBC`, `HBO`, `Twitch`, `Discord`, `Steam`, `Paypal`, `PikPak`, `Linkedin`, plus dev domains)
+  - Direct & China: `Direct`, `China` (includes custom direct additions)
 
-## Initial Cleanup & Maintenance Notes
+## Changelog
 
-- Migrated all 42 referenced lists into this repository with deterministic sorting and unified formatting.
-- Removed exact intra-file duplicates and redundant subdomains covered by parent `host-suffix` entries in the same file.
-- Removed cross-file exact duplicates across enabled lists following top-to-bottom priority (keeping `China.list` as the comprehensive direct list and `Direct.list` as a non-overlapping supplement).
-- Removed misrouted/overly broad entries:
-  - `Bahamut.list`: `digicert.com`, `gvt1.com`
-  - `Disney.list` / `HBO.list`: shared AWS `execute-api.*.amazonaws.com`
-  - `Netflix.list`: `onetrust.com`, `cookielaw.org`
-  - `OpenAI.list`: generic third-party SaaS domains (`stripe.com`, `auth0.com`, `sentry.io`, `intercom.io`, `segment.io`, `algolia.net`, etc.)
-  - `TikTok.list`: domestic-shared ByteDance domains (`snssdk.com`, `bytedapm.com`, `ttwebview.com`)
-  - `Facebook.list`: `wa.me`, LINE IP range `119.235.236.0/23`, and overlapping Instagram domains
-  - `Other.list`: conflicting Apple Push domains
-  - `Apple.list`: `crashlytics.com` (kept in `Google.list`)
-  - `Direct.list`: `licdn.com` (kept in `Linkedin.list`)
-- Supplemented missing domains for AI services (`AppleIntelligence`, `OpenAI`, `Claude`, `Perplexity`, `Cursor`, `Ai_other`), `Bilibili`, `Netflix`, `Spotify`, `Telegram`, `Reddit`, `Discord`, `Steam`, `Twitch`, `PikPak`, `Apple_cn`, and developer services in `Other`.
+### Reorganization & Meta Leak Fix
+- Removed `Bahamut.list`.
+- Added standalone `MetaAI.list` (`meta.ai`, `meta-ai-realtime.facebook.com`, `metaaiusercontent.com`, `metaaivm.com`, `ai.meta.com`, `imagine.meta.com`, `llama.meta.com`) and removed them from `Ai_other.list` and `Facebook.list`.
+- Added `threads.com` and `threads.net` to `Instagram.list`.
+- Added `ip-asn, 32934`, full Meta IPv4/IPv6 CIDR blocks, `fbinfra.net`, and `fbpigeon.com` to `Facebook.list`.
+- Removed misattributed LINE IPs (`119.235.224.0/24`, `119.235.232.0/24`) from `Facebook.list`, Apple IP (`17.252.156.0/23`) from `Whatsapp.list`, and overly broad `edgesuite.net` from `Microsoft.list`.
+- Supplemented core domains in `Microsoft.list` and `TikTok.list`.
+- Merged 12 low-frequency services into `Other.list`.
+- Moved custom direct domains into `China.list` and removed duplicate LAN CIDRs from `Direct.list`.
+- Deduplicated exact entries, redundant subdomains, redundant IP-CIDR subnets, and cross-file overlaps across all 30 lists.

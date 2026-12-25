@@ -1,5 +1,5 @@
 # Instagram rules for Quantumult X
-# Rules: 74
+# Rules: 76
 
 host-suffix, achat-followers-instagram.com, Instagram
 host-suffix, acheter-followers-instagram.com, Instagram
@@ -72,6 +72,8 @@ host-suffix, oninstagram.com, Instagram
 host-suffix, online-instagram.com, Instagram
 host-suffix, onlineinstagram.com, Instagram
 host-suffix, theinstagramhack.com, Instagram
+host-suffix, threads.com, Instagram
+host-suffix, threads.net, Instagram
 host-suffix, web-instagram.net, Instagram
 host-suffix, wwwinstagram.com, Instagram
 host-keyword, instagram, Instagram

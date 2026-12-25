@@ -1,5 +1,5 @@
 # Facebook rules for Quantumult X
-# Rules: 486
+# Rules: 497
 
 host-suffix, aboutfacebook.com, Facebook
 host-suffix, accessfacebookfromschool.com, Facebook
@@ -303,10 +303,12 @@ host-suffix, fbhome.com, Facebook
 host-suffix, fbidb.io, Facebook
 host-suffix, fbinc.com, Facebook
 host-suffix, fbinfer.com, Facebook
+host-suffix, fbinfra.net, Facebook
 host-suffix, fbinnovation.com, Facebook
 host-suffix, fblitho.com, Facebook
 host-suffix, fbmarketing.com, Facebook
 host-suffix, fbmessenger.com, Facebook
+host-suffix, fbpigeon.com, Facebook
 host-suffix, fbredex.com, Facebook
 host-suffix, fbreg.com, Facebook
 host-suffix, fbrell.com, Facebook
@@ -472,13 +474,17 @@ ip-cidr, 108.168.254.65/32, Facebook
 ip-cidr, 108.168.255.224/32, Facebook
 ip-cidr, 108.168.255.227/32, Facebook
 ip-cidr, 108.177.8.0/21, Facebook
-ip-cidr, 119.235.224.0/24, Facebook
-ip-cidr, 119.235.232.0/24, Facebook
-ip-cidr, 129.134.0.0/17, Facebook
-ip-cidr, 157.240.0.0/17, Facebook
+ip-cidr, 129.134.0.0/16, Facebook
+ip-cidr, 157.240.0.0/16, Facebook
+ip-cidr, 163.70.128.0/17, Facebook
 ip-cidr, 169.45.248.118/32, Facebook
 ip-cidr, 173.252.64.0/18, Facebook
+ip-cidr, 179.60.192.0/22, Facebook
+ip-cidr, 185.60.216.0/22, Facebook
+ip-cidr, 199.201.64.0/22, Facebook
+ip-cidr, 204.15.20.0/22, Facebook
 ip-cidr, 3.123.36.126/32, Facebook
+ip-cidr, 31.13.24.0/21, Facebook
 ip-cidr, 31.13.64.0/18, Facebook
 ip-cidr, 35.157.215.84/32, Facebook
 ip-cidr, 35.157.217.255/32, Facebook
@@ -487,3 +493,8 @@ ip-cidr, 54.162.243.80/32, Facebook
 ip-cidr, 54.173.34.141/32, Facebook
 ip-cidr, 54.235.23.242/32, Facebook
 ip-cidr, 54.93.124.31/32, Facebook
+ip-cidr, 66.220.144.0/20, Facebook
+ip-cidr, 69.171.224.0/19, Facebook
+ip-cidr, 69.63.176.0/20, Facebook
+ip6-cidr, 2a03:2880::/32, Facebook
+ip-asn, 32934, Facebook

@@ -13,9 +13,9 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 ## Structure
 
-- `QuantumultX/` — 33 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
+- `QuantumultX/` — 34 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
   - Reject lists (optional / disabled by default in local config): `Hijacking`, `Privacy`, `Advertising`
-  - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Perplexity`, `Cursor`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)
+  - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Perplexity`, `Cursor`, `GoogleAI`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)
   - Streaming & Media: `Bilibili`, `Netflix`, `TikTok`, `Youtube`, `Pornhub`
   - Social & Meta Ecosystem: `Facebook`, `Line`, `Whatsapp`, `Telegram`, `Reddit`, `Instagram` (includes Threads), `Twitter`
   - Tech Giants & General: `Apple_cn`, `Apple`, `Microsoft_cn`, `Microsoft`, `Google`, `Other` (consolidates `PrimeVideo`, `Spotify`, `Disney`, `Abema`, `BBC`, `HBO`, `Twitch`, `Discord`, `Steam`, `Paypal`, `PikPak`, `Linkedin`, plus dev domains)

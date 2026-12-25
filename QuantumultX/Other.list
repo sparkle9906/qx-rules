@@ -1,5 +1,5 @@
 # Other rules for Quantumult X
-# Rules: 712
+# Rules: 728
 
 host, aod-dash-uk-live.akamaized.net, Other
 host, aod-hls-uk-live.akamaized.net, Other
@@ -573,6 +573,22 @@ host-suffix, pypl.net, Other
 host-suffix, pypl.tv, Other
 host-suffix, pythonhosted.org, Other
 host-suffix, quay.io, Other
+host-suffix, redd.it, Other
+host-suffix, reddit-uploaded-media.s3-accelerate.amazonaws.com, Other
+host-suffix, reddit-uploaded-video.s3-accelerate.amazonaws.com, Other
+host-suffix, reddit.app.link, Other
+host-suffix, reddit.com, Other
+host-suffix, redditblog.com, Other
+host-suffix, reddithelp.com, Other
+host-suffix, redditinc.com, Other
+host-suffix, redditmail.com, Other
+host-suffix, redditmedia.com, Other
+host-suffix, redditspace.com, Other
+host-suffix, redditstatic.com, Other
+host-suffix, redditstatus.com, Other
+host-suffix, reddituploads.com, Other
+host-suffix, reddituploads.com.cdn-cf.behance.net, Other
+host-suffix, reddituploads.com.cdn-cf.dropbox.com, Other
 host-suffix, s-xoom.com, Other
 host-suffix, s.team, Other
 host-suffix, scdn.co, Other

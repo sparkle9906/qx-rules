@@ -1,0 +1,24 @@
+# Microsoft_cn rules for Quantumult X
+# Rules: 21
+
+host, res-1.cdn.office.net, Microsoft_cn
+host, res.cdn.office.net, Microsoft_cn
+host, statics.teams.cdn.office.net, Microsoft_cn
+host-suffix, build.microsoft.com, Microsoft_cn
+host-suffix, cn.windowssearch.com, Microsoft_cn
+host-suffix, ctldl.windowsupdate.com, Microsoft_cn
+host-suffix, devblogs.microsoft.com, Microsoft_cn
+host-suffix, developer.microsoft.com, Microsoft_cn
+host-suffix, dl.delivery.mp.microsoft.com, Microsoft_cn
+host-suffix, docs.microsoft.com, Microsoft_cn
+host-suffix, download.microsoft.com, Microsoft_cn
+host-suffix, download.prss.microsoft.com, Microsoft_cn
+host-suffix, download.visualstudio.microsoft.com, Microsoft_cn
+host-suffix, download.windowsupdate.com, Microsoft_cn
+host-suffix, fs.microsoft.com, Microsoft_cn
+host-suffix, learn.microsoft.com, Microsoft_cn
+host-suffix, officecdn.microsoft.com, Microsoft_cn
+host-suffix, sdx.microsoft.com, Microsoft_cn
+host-suffix, storeedgefd.dsx.mp.microsoft.com, Microsoft_cn
+host-suffix, wscont1.apps.microsoft.com, Microsoft_cn
+host-suffix, wscont2.apps.microsoft.com, Microsoft_cn

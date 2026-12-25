@@ -1,0 +1,27 @@
+# Other rules for Quantumult X
+# Rules: 24
+
+host-suffix, brew.sh, Other
+host-suffix, debian.org, Other
+host-suffix, docker.com, Other
+host-suffix, docker.io, Other
+host-suffix, dockerhub.com, Other
+host-suffix, ghcr.io, Other
+host-suffix, git.io, Other
+host-suffix, github.blog, Other
+host-suffix, github.com, Other
+host-suffix, github.dev, Other
+host-suffix, github.io, Other
+host-suffix, githubapp.com, Other
+host-suffix, githubassets.com, Other
+host-suffix, githubstatus.com, Other
+host-suffix, githubusercontent.com, Other
+host-suffix, gitlab.com, Other
+host-suffix, nikke-en.com, Other
+host-suffix, npmjs.com, Other
+host-suffix, npmjs.org, Other
+host-suffix, pypi.org, Other
+host-suffix, pythonhosted.org, Other
+host-suffix, quay.io, Other
+host-suffix, technews.tw, Other
+host-suffix, ubuntu.com, Other

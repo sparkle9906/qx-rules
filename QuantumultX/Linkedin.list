@@ -1,0 +1,15 @@
+# Linkedin rules for Quantumult X
+# Rules: 12
+
+host, e122475.dscg.akamaiedge.net, Linkedin
+host, licdn.cn.cdn20.com, Linkedin
+host, linkedin.sc.omtrdc.net, Linkedin
+host-suffix, bizographics.com, Linkedin
+host-suffix, l-0005.dc-msedge.net, Linkedin
+host-suffix, l-0005.l-msedge.net, Linkedin
+host-suffix, licdn.cn, Linkedin
+host-suffix, licdn.com, Linkedin
+host-suffix, linkedin.at, Linkedin
+host-suffix, linkedin.cn, Linkedin
+host-suffix, linkedin.com, Linkedin
+host-suffix, lnkd.in, Linkedin

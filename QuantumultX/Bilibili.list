@@ -1,0 +1,21 @@
+# Bilibili rules for Quantumult X
+# Rules: 18
+
+host-suffix, acg.tv, Bilibili
+host-suffix, acgvideo.com, Bilibili
+host-suffix, b23.tv, Bilibili
+host-suffix, biliapi.com, Bilibili
+host-suffix, biliapi.net, Bilibili
+host-suffix, bilibili.com, Bilibili
+host-suffix, bilibili.tv, Bilibili
+host-suffix, biligame.com, Bilibili
+host-suffix, biligame.net, Bilibili
+host-suffix, biliintl.com, Bilibili
+host-suffix, bilivideo.cn, Bilibili
+host-suffix, bilivideo.com, Bilibili
+host-suffix, bilivideo.net, Bilibili
+host-suffix, hdslb.com, Bilibili
+host-suffix, hdslb.net, Bilibili
+host-suffix, im9.com, Bilibili
+host-suffix, mincdn.com, Bilibili
+host-suffix, smtcdns.net, Bilibili

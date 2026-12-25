@@ -1,0 +1,30 @@
+# PrimeVideo rules for Quantumult X
+# Rules: 27
+
+host, d1v5ir2lpwr8os.cloudfront.net, PrimeVideo
+host, d22qjgkvxw22r6.cloudfront.net, PrimeVideo
+host, d25xi40x97liuc.cloudfront.net, PrimeVideo
+host, d27xxe7juh1us6.cloudfront.net, PrimeVideo
+host, dmqdd6hw24ucf.cloudfront.net, PrimeVideo
+host-suffix, aiv-cdn.net, PrimeVideo
+host-suffix, aiv-delivery.net, PrimeVideo
+host-suffix, amazonprimevideo.cn, PrimeVideo
+host-suffix, amazonprimevideo.com.cn, PrimeVideo
+host-suffix, amazonprimevideos.com, PrimeVideo
+host-suffix, amazonvideo.cc, PrimeVideo
+host-suffix, amazonvideo.com, PrimeVideo
+host-suffix, atv-ps.amazon.com, PrimeVideo
+host-suffix, avodmp4s3ww-a.akamaihd.net, PrimeVideo
+host-suffix, fls-na.amazon.com, PrimeVideo
+host-suffix, llnwd.net, PrimeVideo
+host-suffix, media-amazon.com, PrimeVideo
+host-suffix, prime-video.com, PrimeVideo
+host-suffix, primevideo.cc, PrimeVideo
+host-suffix, primevideo.com, PrimeVideo
+host-suffix, primevideo.info, PrimeVideo
+host-suffix, primevideo.org, PrimeVideo
+host-suffix, primevideo.tv, PrimeVideo
+host-suffix, pv-cdn.net, PrimeVideo
+host-keyword, avoddashs, PrimeVideo
+user-agent, InstantVideo.US*, PrimeVideo
+user-agent, Prime%20Video*, PrimeVideo

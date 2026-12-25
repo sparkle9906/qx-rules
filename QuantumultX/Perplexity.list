@@ -1,0 +1,8 @@
+# Perplexity rules for Quantumult X
+# Rules: 5
+
+host-suffix, perplexity-ai.com, Perplexity
+host-suffix, perplexity.ai, Perplexity
+host-suffix, perplexity.com, Perplexity
+host-suffix, pplx-res.cloudinary.com, Perplexity
+host-suffix, pplx.ai, Perplexity

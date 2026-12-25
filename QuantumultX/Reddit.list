@@ -1,0 +1,19 @@
+# Reddit rules for Quantumult X
+# Rules: 16
+
+host-suffix, redd.it, Reddit
+host-suffix, reddit-uploaded-media.s3-accelerate.amazonaws.com, Reddit
+host-suffix, reddit-uploaded-video.s3-accelerate.amazonaws.com, Reddit
+host-suffix, reddit.app.link, Reddit
+host-suffix, reddit.com, Reddit
+host-suffix, redditblog.com, Reddit
+host-suffix, reddithelp.com, Reddit
+host-suffix, redditinc.com, Reddit
+host-suffix, redditmail.com, Reddit
+host-suffix, redditmedia.com, Reddit
+host-suffix, redditspace.com, Reddit
+host-suffix, redditstatic.com, Reddit
+host-suffix, redditstatus.com, Reddit
+host-suffix, reddituploads.com, Reddit
+host-suffix, reddituploads.com.cdn-cf.behance.net, Reddit
+host-suffix, reddituploads.com.cdn-cf.dropbox.com, Reddit

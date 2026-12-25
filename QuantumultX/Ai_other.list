@@ -1,5 +1,5 @@
 # Ai_other rules for Quantumult X
-# Rules: 45
+# Rules: 52
 
 host, trae-api-sg.mchost.guru, Ai_other
 host-suffix, augmentcode.com, Ai_other
@@ -34,8 +34,15 @@ host-suffix, notion.site, Ai_other
 host-suffix, notion.so, Ai_other
 host-suffix, openrouter.ai, Ai_other
 host-suffix, origin-tracker.githubusercontent.com, Ai_other
+host-suffix, perplexity-ai.com, Ai_other
+host-suffix, perplexity.ai, Ai_other
+host-suffix, perplexity.com, Ai_other
+host-suffix, perplexity.io, Ai_other
 host-suffix, poe.com, Ai_other
 host-suffix, poecdn.net, Ai_other
+host-suffix, pplx-res.cloudinary.com, Ai_other
+host-suffix, pplx.ai, Ai_other
+host-suffix, pplx.io, Ai_other
 host-suffix, replicate.com, Ai_other
 host-suffix, runwayml.com, Ai_other
 host-suffix, suno.ai, Ai_other

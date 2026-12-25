@@ -1,0 +1,19 @@
+# FANZA rules for Quantumult X
+# Rules: 16
+
+host-suffix, api-p.videomarket.jp, FANZA
+host-suffix, dmm-corp.com, FANZA
+host-suffix, dmm-extension.com, FANZA
+host-suffix, dmm-tv.com, FANZA
+host-suffix, dmm.co.jp, FANZA
+host-suffix, dmm.com, FANZA
+host-suffix, dmm.hk, FANZA
+host-suffix, dmmapis.com, FANZA
+host-suffix, dmmgames.com, FANZA
+host-suffix, dmmrex.com, FANZA
+host-suffix, fanza.co.jp, FANZA
+host-suffix, fanza.com, FANZA
+host-suffix, fanza.jp, FANZA
+host-suffix, navismithapis-cdn.com, FANZA
+ip-cidr, 125.6.189.7/32, FANZA
+ip-cidr, 203.104.209.7/32, FANZA

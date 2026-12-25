@@ -1,9 +1,10 @@
 # China rules for Quantumult X
-# Rules: 3703
+# Rules: 3736
 
 host, analytics.strava.com, China
 host, blzddist1-a.akamaihd.net, China
 host, cdn.angruo.com, China
+host, cdn.hockeyapp.net, China
 host, client.amplifi.com, China
 host, download.jetbrains.com, China
 host, download.microsoft.com, China
@@ -14,6 +15,7 @@ host, ntservicepack.microsoft.com, China
 host, origin-a.akamaihd.ne, China
 host, origin-a.akamaihd.net, China
 host, passenger.t3go.cn, China
+host, slife.xy-asia.com, China
 host, sms.imagetasks.com, China
 host, steamcommunity-a.akamaihd.net, China
 host, www.libvideo.com, China
@@ -1011,6 +1013,7 @@ host-suffix, csci.hk, China
 host-suffix, csdn.com, China
 host-suffix, csdn.net, China
 host-suffix, csfounder.com, China
+host-suffix, csgo.wmsj.cn, China
 host-suffix, csmjzs.com, China
 host-suffix, cspro.org, China
 host-suffix, csslcloud.net, China
@@ -1051,6 +1054,7 @@ host-suffix, czybjz.com, China
 host-suffix, dadajiasu.com, China
 host-suffix, dadighost.com, China
 host-suffix, daguzhe.com, China
+host-suffix, dailygn.com, China
 host-suffix, dajiabao.com, China
 host-suffix, dajie.com, China
 host-suffix, dajieimg.com, China
@@ -1127,6 +1131,8 @@ host-suffix, diyiyou.com, China
 host-suffix, dj99.com, China
 host-suffix, dji.com, China
 host-suffix, dl-vip.pcfaster.baidu.co.th, China
+host-suffix, dl.steam.clngaa.com, China
+host-suffix, dl.steam.ksyna.com, China
 host-suffix, dler.cloud, China
 host-suffix, dlgslb.net, China
 host-suffix, dlnel.com, China
@@ -1158,10 +1164,13 @@ host-suffix, dongchediapp.com, China
 host-suffix, dongguantoday.com, China
 host-suffix, dongting.com, China
 host-suffix, dopa.com, China
+host-suffix, dota2.wmsj.cn, China
 host-suffix, doticloud.com, China
 host-suffix, douban.com, China
 host-suffix, douban.fm, China
 host-suffix, doubanio.com, China
+host-suffix, doubao.com, China
+host-suffix, doubaocdn.com, China
 host-suffix, douxie.com, China
 host-suffix, douyu.com, China
 host-suffix, douyu.tv, China
@@ -1276,12 +1285,14 @@ host-suffix, fastapi.net, China
 host-suffix, fastcdn.com, China
 host-suffix, fbank.com, China
 host-suffix, fdcyun.com, China
+host-suffix, feelgood.cn, China
 host-suffix, feidee.com, China
 host-suffix, feidee.net, China
 host-suffix, feihuo.com, China
 host-suffix, feiliao.com, China
 host-suffix, feimaoyun.com, China
 host-suffix, feiniaomy.com, China
+host-suffix, feishu.cn, China
 host-suffix, feishu.net, China
 host-suffix, feishucdn.com, China
 host-suffix, feishupkg.com, China
@@ -1323,6 +1334,7 @@ host-suffix, foxmail.com, China
 host-suffix, fqjob.net, China
 host-suffix, fqnovel.com, China
 host-suffix, fqnovelpic.com, China
+host-suffix, fqnovelstatic.com, China
 host-suffix, fqnovelvod.com, China
 host-suffix, frdic.com, China
 host-suffix, freebuf.com, China
@@ -1744,6 +1756,7 @@ host-suffix, infoqstatic.com, China
 host-suffix, inftab.com, China
 host-suffix, intltencentcos.com, China
 host-suffix, iop.org, China
+host-suffix, iot-tencent.com, China
 host-suffix, ip-cdn.com, China
 host-suffix, ip.la, China
 host-suffix, ip138.com, China
@@ -1896,6 +1909,7 @@ host-suffix, jianguoyun.com, China
 host-suffix, jianshu.com, China
 host-suffix, jianshu.io, China
 host-suffix, jianshuapi.com, China
+host-suffix, jianying.com, China
 host-suffix, jianyuweb.com, China
 host-suffix, jianzhi8.com, China
 host-suffix, jiaodong.net, China
@@ -2124,7 +2138,6 @@ host-suffix, letv.com, China
 host-suffix, letvcdn.com, China
 host-suffix, letvcloud.com, China
 host-suffix, letvimg.com, China
-host-suffix, lf-rc1.yhgfb-cn-static.com, China
 host-suffix, lhzq.com, China
 host-suffix, liangxinyao.com, China
 host-suffix, lianjia.com, China
@@ -2384,6 +2397,7 @@ host-suffix, nanyangpt.com, China
 host-suffix, nattest-china.com, China
 host-suffix, nature.com, China
 host-suffix, ncore.cc, China
+host-suffix, ndcpp.com, China
 host-suffix, nease.net, China
 host-suffix, neohytung.com, China
 host-suffix, netbian.com, China
@@ -2425,6 +2439,7 @@ host-suffix, nzsiteres.com, China
 host-suffix, nzwgs.com, China
 host-suffix, oadz.com, China
 host-suffix, oascentral.sina.com.hk, China
+host-suffix, oceanengine.com, China
 host-suffix, ocwms.com, China
 host-suffix, oecd-ilibrary.org, China
 host-suffix, oeeee.com, China
@@ -2632,8 +2647,10 @@ host-suffix, qiyi.com, China
 host-suffix, qiyipic.com, China
 host-suffix, qiyukf.com, China
 host-suffix, qizuang.com, China
+host-suffix, qlogo.cn, China
 host-suffix, qnsdk.com, China
 host-suffix, qnssl.com, China
+host-suffix, qpic.cn, China
 host-suffix, qq.cn.com, China
 host-suffix, qq.com, China
 host-suffix, qq.design, China
@@ -2666,6 +2683,7 @@ host-suffix, qy.net, China
 host-suffix, qyer.com, China
 host-suffix, qyerstatic.com, China
 host-suffix, qyunapp.com, China
+host-suffix, qznovelvod.com, China
 host-suffix, qzone.com, China
 host-suffix, rainclassroom.com, China
 host-suffix, rarbg.to, China
@@ -2837,6 +2855,7 @@ host-suffix, spcdntip.com, China
 host-suffix, spcdntipbak.com, China
 host-suffix, spcloudhw.com, China
 host-suffix, spcloudhw.net, China
+host-suffix, speedtest.cn, China
 host-suffix, speedws.info, China
 host-suffix, speedws.org, China
 host-suffix, speiyou.com, China
@@ -2853,13 +2872,18 @@ host-suffix, sslawy.com, China
 host-suffix, sslibrary.com, China
 host-suffix, sspai.com, China
 host-suffix, ssports.com, China
+host-suffix, st.dl.bscstorage.net, China
+host-suffix, st.dl.eccdnx.com, China
+host-suffix, st.dl.pinyuncloud.com, China
 host-suffix, starbaby.cc, China
 host-suffix, starbaby.com, China
 host-suffix, starlakelab.com, China
+host-suffix, starrydyn.com, China
 host-suffix, startssl.com, China
 host-suffix, staticdn.net, China
 host-suffix, staticfile.org, China
 host-suffix, stcn.com, China
+host-suffix, steamcontent.tnkjmec.com, China
 host-suffix, steampp.net, China
 host-suffix, stepfun.com, China
 host-suffix, stockstar.com, China
@@ -3139,6 +3163,7 @@ host-suffix, uewaf.com, China
 host-suffix, ufileos.com, China
 host-suffix, ugdtimg.com, China
 host-suffix, uggame.com, China
+host-suffix, ugsdk.cn, China
 host-suffix, ugslb.com, China
 host-suffix, ugslb.info, China
 host-suffix, ugslb.net, China
@@ -3217,8 +3242,12 @@ host-suffix, vmall.com, China
 host-suffix, vmallres.com, China
 host-suffix, vobao.com, China
 host-suffix, vodtcbk.com, China
+host-suffix, volccdn.com, China
 host-suffix, volceapplog.com, China
+host-suffix, volcengine.com, China
 host-suffix, volces.com, China
+host-suffix, volcimagex.net, China
+host-suffix, volcvideo.com, China
 host-suffix, volcvod.com, China
 host-suffix, vpgame.com, China
 host-suffix, vxo7tu.com, China
@@ -3298,6 +3327,7 @@ host-suffix, wiwide.com, China
 host-suffix, wjx.com, China
 host-suffix, wjx.top, China
 host-suffix, wkcdn.com, China
+host-suffix, wmsjsteam.com, China
 host-suffix, wmzhe.com, China
 host-suffix, wnhuifu.com, China
 host-suffix, wo116114.com, China
@@ -3453,6 +3483,7 @@ host-suffix, yfp2p.net, China
 host-suffix, yfscdn.net, China
 host-suffix, yh31.com, China
 host-suffix, yhd.com, China
+host-suffix, yhgfb-cn-static.com, China
 host-suffix, yicai.com, China
 host-suffix, yiche.com, China
 host-suffix, yigao.com, China
@@ -3633,6 +3664,7 @@ host-suffix, zmzapi.com, China
 host-suffix, zmzapi.net, China
 host-suffix, zmzfile.com, China
 host-suffix, zofund.com, China
+host-suffix, zoho.com, China
 host-suffix, zongheng.com, China
 host-suffix, zoom3g.com, China
 host-suffix, zpb365.com, China
@@ -3690,6 +3722,7 @@ user-agent, hearthstone*, China
 user-agent, hide*, China
 user-agent, ting_en, China
 ip-cidr, 1.255.62.0/24, China
+ip-cidr, 100.64.0.0/10, China
 ip-cidr, 101.32.118.0/23, China
 ip-cidr, 101.32.96.0/20, China
 ip-cidr, 119.28.28.28/32, China

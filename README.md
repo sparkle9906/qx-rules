@@ -13,14 +13,14 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 ## Structure
 
-- `QuantumultX/` — 34 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
+- `QuantumultX/` — 33 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
   - Reject lists (optional / disabled by default in local config): `Hijacking`, `Privacy`, `Advertising`
   - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Cursor`, `GoogleAI`, `Grok`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)
   - Streaming & Media: `Bilibili`, `Netflix`, `TikTok`, `Youtube`, `Pornhub`, `FANZA`
   - Social & Meta Ecosystem: `Facebook`, `Line`, `Whatsapp`, `Telegram`, `Instagram` (includes Threads), `Twitter`
   - Tech Giants & General: `Apple_cn`, `Apple`, `Microsoft_cn`, `Microsoft`, `Google`, `Other` (consolidates `PrimeVideo`, `Spotify`, `Disney`, `Abema`, `BBC`, `HBO`, `Twitch`, `Discord`, `Steam`, `Paypal`, `PikPak`, `Linkedin`, `Reddit`, plus dev domains)
   - Standalone China Apps: `Xiaohongshu`, `Douyin`, `WeChat`
-  - Direct & China: `Direct`, `China` (includes custom direct additions)
+  - China Direct: `China` (includes custom direct additions and merged `Direct` rules)
 
 ## Changelog
 

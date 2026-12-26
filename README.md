@@ -26,6 +26,11 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 ## Changelog
 
+### Tier C China.list Pruning (Backed by Loyalsoldier GeoIP2)
+- Pruned `China.list` from `3,646` to `418` rules (`-3,228` rules), retaining all user custom additions, all live-hit rules, mainstream domestic tech/cloud/finance/travel/CDN domains, `host-suffix, cn`, 6 `host-keyword`s, 9 IPv4 + 4 IPv6 CIDRs, and domestic app UAs; obscure domestic sites fall back cleanly to `geoip, cn, direct` (Loyalsoldier `Country.mmdb`).
+- Total enabled rules across all 30 lists: **`1,624`** (down from `8,171`).
+- Verified `0` syntax errors, `0` duplicates, `0` redundant `.cn` suffixes, and `0` mismatches in real-traffic log replay.
+
 ### Tier B Rule Pruning (Log-Verified)
 - Pruned vanity typosquatting, deprecated, and keyword-shadowed entries across 7 lists (`8,171 → 4,852` enabled rules, `-3,319` rules):
   - `Apple.list`: `1,544 → 86`

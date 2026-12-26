@@ -16,16 +16,20 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 - `QuantumultX/Rewrite/Siri.snippet` — Self-hosted Quantumult X rewrite snippet mirrored from `NSRingo/Siri` `v4.2.7` (Apache-2.0, bundle under `QuantumultX/Rewrite/Siri/`), served via jsDelivr CDN.
 - `QuantumultX/Rewrite/WeatherKit.snippet` — Self-hosted Quantumult X rewrite snippet mirrored from `NSRingo/WeatherKit` `v3.3.2` (Apache-2.0, bundles under `QuantumultX/Rewrite/WeatherKit/`), served entirely via jsDelivr CDN with recommended zero-BoxJs defaults.
   - Remember to also add `host, weather-analytics-events.apple.com, reject`, `host-suffix, tthr.apple.com, reject`, and `host, tether.edge.apple, reject` to local `[filter_local]` (Quantumult X does not auto-load `#[filter_local]` from remote rewrite snippets).
-- `QuantumultX/` — 31 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
+- `QuantumultX/` — 32 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
   - AdBlock / Reject (enabled by default, consolidates and replaces legacy `Hijacking`/`Privacy`/`Advertising`): `AdBlock` (185 precise zero-false-positive rules, no stale `/32` IPs or overbroad keywords)
   - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Cursor`, `GoogleAI`, `Grok`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)
   - Streaming & Media: `Bilibili`, `Netflix`, `TikTok`, `Youtube`, `Pornhub`, `FANZA`
   - Social & Meta Ecosystem: `Facebook`, `Line`, `Whatsapp`, `Telegram`, `Instagram` (includes Threads), `Twitter`
+  - Regional & K-pop: `Korea` (Weverse, Bubble/DearU, Lysn, Fromm, b.stage, Mnet Plus, Melon, Naver, Kakao, Coupang, Korean communities, plus `kr` TLD fallback)
   - Tech Giants & General: `Apple_cn`, `Apple`, `Microsoft_cn`, `Microsoft`, `Google`, `Other` (consolidates `PrimeVideo`, `Spotify`, `Disney`, `Abema`, `BBC`, `HBO`, `Twitch`, `Discord`, `Steam`, `Paypal`, `PikPak`, `Linkedin`, `Reddit`, plus dev domains)
   - Standalone China Apps: `Xiaohongshu`, `Douyin`, `WeChat`
   - China Direct: `China` (includes custom direct additions and merged `Direct` rules)
 
 ## Changelog
+
+### Added Korea / K-pop Rule List
+- Added `QuantumultX/Korea.list` (`102` rules) covering Weverse/HYBE, Bubble/DearU/Lysn, K-pop agencies/voting/stores, Korean music/streaming, Naver, Kakao/Daum, Korean communities, Coupang/daily apps, and `host-suffix, kr`. Default policy: `Korea` → `🇰🇷 韩国节点`.
 
 ### Consolidated Modern AdBlock List (3 → 1)
 - Replaced legacy disabled `Hijacking.list` (228), `Privacy.list` (20), and `Advertising.list` (334) — which contained 199 stale `/32` cloud IPs and 196 overbroad `host-keyword` rules — with a single curated `AdBlock.list` (`185` precise `host-suffix` / `host-wildcard` rules covering CN splash/feed ad SDKs, overseas ad/attribution networks, and JP/APAC web ad networks).

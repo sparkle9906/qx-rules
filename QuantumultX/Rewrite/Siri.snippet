@@ -1,0 +1,28 @@
+#!name =  iRingo: ⭕ Siri (Self-Hosted)
+#!desc = iOS 18⬆️ & macOS 15⬆️\n上游来源: NSRingo/Siri v4.2.7 (Apache-2.0)\n全面自定义「Siri 请求」功能。\n⚠️ 不含自定义「Siri 建议」功能。
+#!openUrl = http://boxjs.com/#/app/iRingo.Siri
+#!author = VirgilClyne (mirrored by sparkle9906)
+#!homepage = https://NSRingo.github.io/guide/Siri/siri
+#!icon = https://developer.apple.com/assets/elements/icons/siri/siri-128x128.png
+#!category =  iRingo
+#!date = 2026-12-26
+#!version = 4.2.7
+
+#[rewrite_local]
+# ⭕ Siri.Search.request
+^https?:\/\/(api-siri|api2|api-.+)\.smoot\.apple\.com\/search url script-request-header https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+# ⭕ Siri.SiriSearch.request
+^https?:\/\/(guzzoni|api2|api-.+)\.smoot\.apple\.com\/apple\.parsec\.siri\.v2alpha\.SiriSearch\/SiriSearch url script-request-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+# 🔍 Safari.SafariSearch.request
+^https?:\/\/api-safari(-.+)?\.smoot\.apple\.com\/apple\.parsec\.safari\.v1alpha\.SafariSearch\/SafariSearch url script-request-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+# 🔍 Lookup.LookupSearch.request
+^https?:\/\/api-lookup(-.+)?\.smoot\.apple\.com\/apple\.parsec\.lookup\.v1alpha\.LookupSearch\/LookupSearch url script-request-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+# 🔍 Visualsearch.VisualSearch.request
+^https?:\/\/(api2|api-.+)\.smoot\.apple\.com\/apple\.parsec\.visualsearch\.v2\.VisualSearch\/VisualSearch url script-request-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+# 🔍 ResponseFramework.Engagement.EngagementSearch.request
+^https?:\/\/(api-.+)\.smoot\.apple\.com\/apple\.parsec\.responseframework\.engagement\.v1alpha\.EngagementSearch\/EngagementSearch url script-request-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+# 🔍 Spotlight.ZkwSuggestService.request
+^https?:\/\/(api-.+)\.smoot\.apple\.com\/apple\.parsec\.spotlight\.v1alpha\.ZkwSuggestService\/Suggest url script-request-body https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@ecd0c86fcf42859c4ec14fd65e3890e62d3df75e/QuantumultX/Rewrite/Siri/request.bundle.js
+
+#[mitm]
+hostname = guzzoni.smoot.apple.com, api2.smoot.apple.com, api-*.smoot.apple.com

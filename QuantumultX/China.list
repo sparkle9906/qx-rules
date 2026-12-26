@@ -1,6 +1,3 @@
-# China rules for Quantumult X
-# Rules: 3668
-
 host, blzddist1-a.akamaihd.net, China
 host, cdn.angruo.com, China
 host, download.jetbrains.com, China
@@ -383,12 +380,7 @@ host-suffix, alimebot.com, China
 host-suffix, alimei.com, China
 host-suffix, alipan.com, China
 host-suffix, alipay.com, China
-host-suffix, alipay.hk, China
-host-suffix, alipaydns.com, China
-host-suffix, alipaylog.com, China
-host-suffix, alipaymo.com, China
 host-suffix, alipayobjects.com, China
-host-suffix, alipayplus.com, China
 host-suffix, aliplus.com, China
 host-suffix, aliresearch.com, China
 host-suffix, alisoft.com, China
@@ -400,13 +392,9 @@ host-suffix, aliunicorn.com, China
 host-suffix, aliway.com, China
 host-suffix, aliwork.com, China
 host-suffix, alixiaomi.com, China
-host-suffix, aliyun-inc.com, China
-host-suffix, aliyun-iot-share.com, China
 host-suffix, aliyun.com, China
-host-suffix, aliyuncdn.com, China
 host-suffix, aliyuncs.com, China
 host-suffix, aliyundrive.com, China
-host-suffix, aliyundrive.net, China
 host-suffix, alizhaopin.com, China
 host-suffix, alloyteam.com, China
 host-suffix, allyes.com, China
@@ -474,12 +462,6 @@ host-suffix, babytreeimg.com, China
 host-suffix, baduziyuan.com, China
 host-suffix, baichuan-ai.com, China
 host-suffix, baidu.com, China
-host-suffix, baidubce.com, China
-host-suffix, baidubcr.com, China
-host-suffix, baiducontent.com, China
-host-suffix, baidufree.com, China
-host-suffix, baidupan.com, China
-host-suffix, baidupcs.com, China
 host-suffix, baidustatic.com, China
 host-suffix, baifae.com, China
 host-suffix, baifendian.com, China
@@ -1102,7 +1084,6 @@ host-suffix, discuz.org, China
 host-suffix, diyiyou.com, China
 host-suffix, dj99.com, China
 host-suffix, dji.com, China
-host-suffix, dl-vip.pcfaster.baidu.co.th, China
 host-suffix, dl.steam.clngaa.com, China
 host-suffix, dl.steam.ksyna.com, China
 host-suffix, dler.cloud, China
@@ -1605,11 +1586,8 @@ host-suffix, hxcdn.net, China
 host-suffix, hxfy888.com, China
 host-suffix, hxsd.com, China
 host-suffix, hypergryph.com, China
-host-suffix, hz.pre.tbusergw.taobao.net, China
-host-suffix, hz.tbusergw.taobao.net, China
 host-suffix, i360mall.com, China
 host-suffix, i3839.com, China
-host-suffix, ialicdn.com, China
 host-suffix, iask.com, China
 host-suffix, ibaotu.com, China
 host-suffix, ibcet.org, China
@@ -2323,7 +2301,6 @@ host-suffix, muzhiwan.com, China
 host-suffix, mxhichina.com, China
 host-suffix, my-qcloud.com, China
 host-suffix, my4399.com, China
-host-suffix, myalicdn.com, China
 host-suffix, myanonamouse.net, China
 host-suffix, myapp.com, China
 host-suffix, mychinaunicom.com, China
@@ -2647,7 +2624,6 @@ host-suffix, renren-inc.com, China
 host-suffix, renren.com, China
 host-suffix, resset.com, China
 host-suffix, rfchost.com, China
-host-suffix, rj.m.taobao.co, China
 host-suffix, rmwxgame.com, China
 host-suffix, rockyenglish.com, China
 host-suffix, rong360.com, China
@@ -2876,7 +2852,6 @@ host-suffix, tanx.com, China
 host-suffix, tanxlog.istreamsche.com, China
 host-suffix, tao123.com, China
 host-suffix, taobao.com, China
-host-suffix, taobao.org, China
 host-suffix, taobaocdn.com, China
 host-suffix, taobizhong.com, China
 host-suffix, taoche.com, China

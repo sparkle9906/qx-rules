@@ -26,6 +26,17 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 ## Changelog
 
+### Tier B Rule Pruning (Log-Verified)
+- Pruned vanity typosquatting, deprecated, and keyword-shadowed entries across 7 lists (`8,171 → 4,852` enabled rules, `-3,319` rules):
+  - `Apple.list`: `1,544 → 86`
+  - `Google.list`: `728 → 122`
+  - `Other.list`: `685 → 103`
+  - `Facebook.list`: `483 → 57` (all 17 IPv4, 2 IPv6, and `ip-asn, 32934` preserved)
+  - `Youtube.list`: `182 → 22`
+  - `Instagram.list`: `75 → 10`
+  - `China.list`: `3,668 → 3,646` (only 22 keyword-shadowed subdomains removed)
+- Verified `0` syntax errors, `0` duplicates, and `0` mismatches replaying 901 TCP + 223 UDP unique real-traffic domain hits.
+
 ### Reorganization & Meta Leak Fix
 - Removed `Bahamut.list`.
 - Added standalone `MetaAI.list` (`meta.ai`, `meta-ai-realtime.facebook.com`, `metaaiusercontent.com`, `metaaivm.com`, `ai.meta.com`, `imagine.meta.com`, `llama.meta.com`) and removed them from `Ai_other.list` and `Facebook.list`.

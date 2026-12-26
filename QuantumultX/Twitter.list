@@ -1,7 +1,3 @@
-# Twitter rules for Quantumult X
-# Rules: 35
-
-host-suffix, ads-twitter.com, Twitter
 host-suffix, ads-x.com, Twitter
 host-suffix, cms-twdigitalassets.com, Twitter
 host-suffix, periscope.tv, Twitter

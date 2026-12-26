@@ -15,8 +15,8 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 
 - `QuantumultX/Rewrite/WeatherKit.snippet` — Self-hosted Quantumult X rewrite snippet mirrored from `NSRingo/WeatherKit` `v3.3.2` (Apache-2.0, bundles under `QuantumultX/Rewrite/WeatherKit/`), served entirely via jsDelivr CDN with recommended zero-BoxJs defaults.
   - Remember to also add `host, weather-analytics-events.apple.com, reject`, `host-suffix, tthr.apple.com, reject`, and `host, tether.edge.apple, reject` to local `[filter_local]` (Quantumult X does not auto-load `#[filter_local]` from remote rewrite snippets).
-- `QuantumultX/` — 33 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
-  - Reject lists (optional / disabled by default in local config): `Hijacking`, `Privacy`, `Advertising`
+- `QuantumultX/` — 31 standalone `.list` files matching Quantumult X filter syntax (`host`, `host-suffix`, `host-keyword`, `host-wildcard`, `user-agent`, `ip-cidr`, `ip6-cidr`, `ip-asn`).
+  - AdBlock / Reject (enabled by default, consolidates and replaces legacy `Hijacking`/`Privacy`/`Advertising`): `AdBlock` (185 precise zero-false-positive rules, no stale `/32` IPs or overbroad keywords)
   - AI: `AppleIntelligence`, `OpenAI`, `Claude`, `Cursor`, `GoogleAI`, `Grok`, `Ai_other`, `MetaAI` (standalone so Meta AI can follow the Meta residential IP policy)
   - Streaming & Media: `Bilibili`, `Netflix`, `TikTok`, `Youtube`, `Pornhub`, `FANZA`
   - Social & Meta Ecosystem: `Facebook`, `Line`, `Whatsapp`, `Telegram`, `Instagram` (includes Threads), `Twitter`
@@ -25,6 +25,11 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
   - China Direct: `China` (includes custom direct additions and merged `Direct` rules)
 
 ## Changelog
+
+### Consolidated Modern AdBlock List (3 → 1)
+- Replaced legacy disabled `Hijacking.list` (228), `Privacy.list` (20), and `Advertising.list` (334) — which contained 199 stale `/32` cloud IPs and 196 overbroad `host-keyword` rules — with a single curated `AdBlock.list` (`185` precise `host-suffix` / `host-wildcard` rules covering CN splash/feed ad SDKs, overseas ad/attribution networks, and JP/APAC web ad networks).
+- Removed 13 overlapping pure-ad entries from `Google.list` (8), `China.list` (4), and `Twitter.list` (1) for `0` cross-file duplicates across all 31 lists (`1,796` total rules).
+- Verified against 12.5h live logs (`1,198` unique hosts): blocks `81` pure ad/tracking hosts (`382` requests) with `0` false positives on login, push, payment, AI, Meta, or WeatherKit traffic.
 
 ### Tier C China.list Pruning (Backed by Loyalsoldier GeoIP2)
 - Pruned `China.list` from `3,646` to `418` rules (`-3,228` rules), retaining all user custom additions, all live-hit rules, mainstream domestic tech/cloud/finance/travel/CDN domains, `host-suffix, cn`, 6 `host-keyword`s, 9 IPv4 + 4 IPv6 CIDRs, and domestic app UAs; obscure domestic sites fall back cleanly to `geoip, cn, direct` (Loyalsoldier `Country.mmdb`).

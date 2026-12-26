@@ -1,8 +1,6 @@
 host-suffix, 1e100.net, Google
 host-suffix, 2mdn-cn.net, Google
 host-suffix, abc.xyz, Google
-host-suffix, admob-cn.com, Google
-host-suffix, admob.com, Google
 host-suffix, adsense.com, Google
 host-suffix, adwords.com, Google
 host-suffix, amp.dev, Google
@@ -12,8 +10,6 @@ host-suffix, ampproject.org, Google
 host-suffix, android.com, Google
 host-suffix, androidtv.com, Google
 host-suffix, apigee.com, Google
-host-suffix, app-measurement-cn.com, Google
-host-suffix, app-measurement.com, Google
 host-suffix, app-measurement.net, Google
 host-suffix, appspot.com, Google
 host-suffix, bazel.build, Google
@@ -29,9 +25,7 @@ host-suffix, crbug.com, Google
 host-suffix, dart.dev, Google
 host-suffix, dartlang.org, Google
 host-suffix, dartsearch.net, Google
-host-suffix, doubleclick-cn.net, Google
 host-suffix, doubleclick.com, Google
-host-suffix, doubleclick.net, Google
 host-suffix, firebase.com, Google
 host-suffix, firebase.io, Google
 host-suffix, firebaseapp.com, Google
@@ -49,7 +43,6 @@ host-suffix, gmail.com, Google
 host-suffix, go.dev, Google
 host-suffix, golang.org, Google
 host-suffix, goo.gl, Google
-host-suffix, google-analytics.com, Google
 host-suffix, google.ca, Google
 host-suffix, google.cn, Google
 host-suffix, google.co.jp, Google
@@ -68,7 +61,6 @@ host-suffix, googleblog.com, Google
 host-suffix, googledrive.com, Google
 host-suffix, googlemail.com, Google
 host-suffix, googlesource.com, Google
-host-suffix, googlesyndication.com, Google
 host-suffix, googletagmanager.com, Google
 host-suffix, googletagservices.com, Google
 host-suffix, googleusercontent.com, Google

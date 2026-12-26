@@ -29,7 +29,7 @@ https://cdn.jsdelivr.net/gh/sparkle9906/qx-rules@main/QuantumultX/<Filename>.lis
 ## Changelog
 
 ### Added Korea / K-pop Rule List
-- Added `QuantumultX/Korea.list` (`102` rules) covering Weverse/HYBE, Bubble/DearU/Lysn, K-pop agencies/voting/stores, Korean music/streaming, Naver, Kakao/Daum, Korean communities, Coupang/daily apps, and `host-suffix, kr`. Default policy: `Korea` → `🇰🇷 韩国节点`.
+- Added `QuantumultX/Korea.list` (`155` rules) covering Weverse/HYBE/Naver Cloud (`ntruss.com`, `ncloud.com`, `vlive.tv`, `phoning.co`), Bubble/DearU/Lysn, K-pop agencies/voting/stores, Korean music/streaming (incl. Coupang Play), Naver, Kakao/Daum, Korean communities, Coupang/daily apps/airlines, Kakao/Naver ASNs (`10158`, `23576`, `38099`), `host-suffix, kr`, and `geoip, kr`. Default policy: `Korea` → `🇰🇷 韩国节点`.
 
 ### Consolidated Modern AdBlock List (3 → 1)
 - Replaced legacy disabled `Hijacking.list` (228), `Privacy.list` (20), and `Advertising.list` (334) — which contained 199 stale `/32` cloud IPs and 196 overbroad `host-keyword` rules — with a single curated `AdBlock.list` (`185` precise `host-suffix` / `host-wildcard` rules covering CN splash/feed ad SDKs, overseas ad/attribution networks, and JP/APAC web ad networks).

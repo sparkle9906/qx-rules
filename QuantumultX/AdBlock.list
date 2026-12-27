@@ -18,7 +18,10 @@ host-suffix, pangolin-sdk-toutiao-b.com, AdBlock
 host-suffix, pangolin-sdk-toutiao1.com, AdBlock
 host-suffix, pangolin-sdk-toutiao2.com, AdBlock
 host-suffix, pangle-ads.com, AdBlock
+host-suffix, pangolin-dsp-toutiao.com, AdBlock
+host-suffix, pglstatp-toutiao.com, AdBlock
 host-suffix, pangolin.snssdk.com, AdBlock
+host-suffix, tr.byteurl.cn, AdBlock
 host-suffix, ad.zijieapi.com, AdBlock
 host-suffix, ads3-normal-hl.zijieapi.com, AdBlock
 host-suffix, ads5-normal-hl.zijieapi.com, AdBlock
@@ -109,6 +112,8 @@ host-suffix, g1.163.com, AdBlock
 host-suffix, nex.163.com, AdBlock
 host-suffix, ad.bilibili.com, AdBlock
 host-suffix, cm.bilibili.com, AdBlock
+host-suffix, erebor.douban.com, AdBlock
+host-suffix, amonsul.douban.com, AdBlock
 host-suffix, doubleclick.net, AdBlock
 host-suffix, doubleclick-cn.net, AdBlock
 host-suffix, googlesyndication.com, AdBlock

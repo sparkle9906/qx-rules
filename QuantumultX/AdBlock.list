@@ -32,6 +32,8 @@ host-suffix, ads5-normal-lq.zijieapi.com, AdBlock
 host-suffix, log.snssdk.com, AdBlock
 host-suffix, mon.snssdk.com, AdBlock
 host-suffix, extlog.snssdk.com, AdBlock
+host-suffix, toblog.ctobsnssdk.com, AdBlock
+host-suffix, v5-daily-cm-ad.douyinvod.com, AdBlock
 host-suffix, mobads.baidu.com, AdBlock
 host-suffix, mobads-logs.baidu.com, AdBlock
 host-suffix, mobads-pre-config.cdn.bcebos.com, AdBlock
@@ -72,6 +74,7 @@ host-suffix, adashx.m.taobao.com, AdBlock
 host-suffix, adashxgc.ut.taobao.com, AdBlock
 host-suffix, h-adashx.ut.taobao.com, AdBlock
 host-suffix, h-adashx.ut.dingtalk.com, AdBlock
+host-suffix, h-adashx.ut.hzshudian.com, AdBlock
 host-suffix, log.mmstat.com, AdBlock
 host-suffix, gm.mmstat.com, AdBlock
 host-suffix, ac.mmstat.com, AdBlock
@@ -84,6 +87,7 @@ host-suffix, sdkapp.uve.weibo.com, AdBlock
 host-suffix, wbapp.uve.weibo.com, AdBlock
 host-suffix, ads-img-al.xhscdn.com, AdBlock
 host-suffix, ads-img-qc.xhscdn.com, AdBlock
+host-suffix, ads-img-bak.xhscdn.com, AdBlock
 host-suffix, ads-video-al.xhscdn.com, AdBlock
 host-suffix, ads-video-qc.xhscdn.com, AdBlock
 host-suffix, ads-i1.xhscdn.com, AdBlock
@@ -114,9 +118,11 @@ host-suffix, ad.bilibili.com, AdBlock
 host-suffix, cm.bilibili.com, AdBlock
 host-suffix, erebor.douban.com, AdBlock
 host-suffix, amonsul.douban.com, AdBlock
+host-suffix, mads.meituan.com, AdBlock
 host-suffix, doubleclick.net, AdBlock
 host-suffix, doubleclick-cn.net, AdBlock
 host-suffix, googlesyndication.com, AdBlock
+host-suffix, googleadservices.com, AdBlock
 host-suffix, admob.com, AdBlock
 host-suffix, admob-cn.com, AdBlock
 host-suffix, app-ads-services.com, AdBlock

@@ -34,7 +34,6 @@ host-suffix, alibabausercontent.com, China
 host-suffix, alicdn.com, China
 host-suffix, alicloudccp.com, China
 host-suffix, alidns.com, China
-host-suffix, alimama.com, China
 host-suffix, alipay.com, China
 host-suffix, alipayobjects.com, China
 host-suffix, aliyun.com, China
@@ -241,6 +240,7 @@ host-suffix, oppo.com, China
 host-suffix, oschina.net, China
 host-suffix, ourwebpic.com, China
 host-suffix, pddpic.com, China
+host-suffix, pddugc.com, China
 host-suffix, perfectworld.com, China
 host-suffix, pinduoduo.com, China
 host-suffix, pinduoduo.net, China
@@ -295,6 +295,7 @@ host-suffix, stepfun.com, China
 host-suffix, suning.com, China
 host-suffix, taobao.com, China
 host-suffix, taobaocdn.com, China
+host-suffix, taopiaopiao.com, China
 host-suffix, taptap.com, China
 host-suffix, tbcache.com, China
 host-suffix, tdnsv5.com, China

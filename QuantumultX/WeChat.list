@@ -1,5 +1,5 @@
 # WeChat rules for Quantumult X
-# Rules: 33
+# Rules: 38
 
 host-suffix, finder.video.qq.com, WeChat
 host-suffix, mmbiz.qlogo.cn, WeChat
@@ -34,3 +34,8 @@ user-agent, MicroMessenger%20Client, WeChat
 user-agent, MicroMessenger*, WeChat
 user-agent, MicroMessengerClient*, WeChat
 user-agent, WeChat*, WeChat
+ip-cidr, 43.134.0.0/16, WeChat
+ip-cidr, 43.156.0.0/14, WeChat
+ip-cidr, 43.160.0.0/14, WeChat
+ip-cidr, 101.32.0.0/15, WeChat
+ip-cidr, 150.109.0.0/16, WeChat

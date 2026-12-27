@@ -1,4 +1,3 @@
-host, token.safebrowsing.apple, Other
 host-suffix, abema-tv.com, Other
 host-suffix, abema.io, Other
 host-suffix, abema.tv, Other
@@ -15,6 +14,7 @@ host-suffix, bbcmedia.co.uk, Other
 host-suffix, braintreegateway.com, Other
 host-suffix, braintreepayments.com, Other
 host-suffix, brew.sh, Other
+host-suffix, crisp.chat, Other
 host-suffix, debian.org, Other
 host-suffix, discomax.com, Other
 host-suffix, discord.com, Other
@@ -30,6 +30,7 @@ host-suffix, docker.io, Other
 host-suffix, dssott.com, Other
 host-suffix, espn.com, Other
 host-suffix, ghcr.io, Other
+host-suffix, giphy.com, Other
 host-suffix, github.com, Other
 host-suffix, github.io, Other
 host-suffix, githubapp.com, Other
@@ -39,6 +40,7 @@ host-suffix, githubusercontent.com, Other
 host-suffix, gitlab.com, Other
 host-suffix, hbo.com, Other
 host-suffix, hbomax.com, Other
+host-suffix, ip.sb, Other
 host-suffix, jsdelivr.net, Other
 host-suffix, jtvnw.net, Other
 host-suffix, licdn.com, Other
@@ -66,7 +68,9 @@ host-suffix, reddit.com, Other
 host-suffix, reddit.tv, Other
 host-suffix, redditmedia.com, Other
 host-suffix, redditstatic.com, Other
+host-suffix, safebrowsing.apple, Other
 host-suffix, scdn.co, Other
+host-suffix, skk.moe, Other
 host-suffix, spotify.com, Other
 host-suffix, spotifycdn.com, Other
 host-suffix, spotifycdn.net, Other
@@ -91,10 +95,8 @@ host-suffix, ubuntu.com, Other
 host-suffix, valvesoftware.com, Other
 host-suffix, venmo.com, Other
 host-keyword, -spotify-, Other
-host-keyword, abematv.akamaized.net, Other
 host-keyword, mypikpak, Other
 host-keyword, paypal, Other
-host-keyword, spotify.com, Other
 host-keyword, steambroadcast, Other
 host-keyword, steamstore, Other
 host-keyword, steamuserimages, Other

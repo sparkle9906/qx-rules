@@ -1,5 +1,5 @@
 # Apple_cn rules for Quantumult X
-# Rules: 78
+# Rules: 86
 
 host, gs-loc-cn.apple.com, Apple_cn
 host-suffix, app-site-association.cdn-apple.com, Apple_cn
@@ -44,8 +44,18 @@ host-suffix, cn.ls.apple.com, Apple_cn
 host-suffix, dispatcher.is.autonavi.com, Apple_cn
 host-suffix, ecgapp.com.cn, Apple_cn
 host-suffix, faceshift.cn, Apple_cn
+host-suffix, gsp10-ssl-cn.ls.apple.com, Apple_cn
+host-suffix, gsp13-cn.ls.apple.com, Apple_cn
+host-suffix, gsp4-cn.ls.apple.com, Apple_cn
 host-suffix, gsp4-cn.ls.apple.com.edgekey.net, Apple_cn
+host-suffix, gsp5-cn.ls.apple.com, Apple_cn
+host-suffix, gsp64-cn-ssl.ls.apple.com, Apple_cn
+host-suffix, gsp85-cn-ssl.ls.apple.com, Apple_cn
+host-suffix, gspe19-2-cn-ssl.ls.apple.com, Apple_cn
 host-suffix, gspe19-cn-ssl.ls.apple.com, Apple_cn
+host-suffix, gspe21-cn-ssl.ls.apple.com, Apple_cn
+host-suffix, gspe35-cn-ssl.ls.apple.com, Apple_cn
+host-suffix, gspe79-cn-ssl.ls.apple.com, Apple_cn
 host-suffix, homepod.cn, Apple_cn
 host-suffix, icloud-apple.cn, Apple_cn
 host-suffix, icloud-content.com.cn, Apple_cn
@@ -77,5 +87,3 @@ host-suffix, updates.cdn-apple.com, Apple_cn
 host-suffix, xn--czrs0t4phtr3a.cn, Apple_cn
 host-suffix, xn--fiqs8sxootzz.cn, Apple_cn
 host-suffix, xn--ohq11k7pl25iyo8a.cn, Apple_cn
-host-wildcard, *-content.icloud.com.cn, Apple_cn
-host-wildcard, gsp*-cn*.ls.apple.com, Apple_cn

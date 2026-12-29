@@ -1,0 +1,14 @@
+# Auto-generated from QuantumultX/Xiaohongshu.list by scripts/sync_clients.py
+# Rules: 12
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-SUFFIX,rednotecdn.com
+DOMAIN-SUFFIX,rnote.com
+DOMAIN-SUFFIX,xhs-cdn.com
+DOMAIN-SUFFIX,xhs.cn
+DOMAIN-SUFFIX,xhscdn.cn
+DOMAIN-SUFFIX,xhscdn.com
+DOMAIN-SUFFIX,xhscdn.net
+DOMAIN-SUFFIX,xhslink.com
+DOMAIN-SUFFIX,xiaohongshu.cn
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,xingin.com

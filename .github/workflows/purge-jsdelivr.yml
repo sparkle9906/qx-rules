@@ -6,10 +6,13 @@ on:
       - main
     paths:
       - 'QuantumultX/**'
+      - 'Loon/**'
+      - 'Shadowrocket/**'
+      - 'scripts/sync_clients.py'
   workflow_dispatch:
     inputs:
       all:
-        description: 'Purge all QuantumultX/*.list files instead of only last commit'
+        description: 'Purge all QuantumultX, Loon, and Shadowrocket files instead of only last commit'
         required: false
         default: false
         type: boolean
@@ -26,15 +29,18 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Collect changed QuantumultX files
+      - name: Verify 3-client sync and security checks
+        run: python3 scripts/sync_clients.py --check
+
+      - name: Collect changed client files
         id: files
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.all }}" = "true" ]; then
-            FILES=$(find QuantumultX -maxdepth 1 -type f -name '*.list' | sort)
+            FILES=$(find QuantumultX Loon Shadowrocket -type f \( -name '*.list' -o -name '*.conf' -o -name '*.snippet' -o -name '*.plugin' -o -name '*.lpx' -o -name '*.sgmodule' \) | sort)
           elif git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
-            FILES=$(git diff --name-only --diff-filter=ACMR HEAD~1 HEAD -- QuantumultX/)
+            FILES=$(git diff --name-only --diff-filter=ACMR HEAD~1 HEAD -- QuantumultX/ Loon/ Shadowrocket/)
           else
-            FILES=$(git diff-tree --no-commit-id --name-only -r HEAD -- QuantumultX/)
+            FILES=$(git diff-tree --no-commit-id --name-only -r HEAD -- QuantumultX/ Loon/ Shadowrocket/)
           fi
 
           echo "=== Target files ==="
@@ -51,7 +57,7 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           if [ -z "$(echo "$TARGET_FILES" | tr -d '[:space:]')" ]; then
-            echo "No QuantumultX files changed; skipping purge."
+            echo "No client files changed; skipping purge."
             exit 0
           fi
 

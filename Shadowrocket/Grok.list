@@ -1,0 +1,7 @@
+# Auto-generated from QuantumultX/Grok.list by scripts/sync_clients.py
+# Rules: 5
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,xai.com

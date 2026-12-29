@@ -1,0 +1,22 @@
+# Auto-generated from QuantumultX/FANZA.list by scripts/sync_clients.py
+# Rules: 20
+DOMAIN-SUFFIX,api-p.videomarket.jp
+DOMAIN-SUFFIX,dmm-cdn.com
+DOMAIN-SUFFIX,dmm-corp.com
+DOMAIN-SUFFIX,dmm-extension.com
+DOMAIN-SUFFIX,dmm-p.com
+DOMAIN-SUFFIX,dmm-tv.com
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,dmm.com
+DOMAIN-SUFFIX,dmm.hk
+DOMAIN-SUFFIX,dmm.jp
+DOMAIN-SUFFIX,dmmapis.com
+DOMAIN-SUFFIX,dmmcloud.com
+DOMAIN-SUFFIX,dmmgames.com
+DOMAIN-SUFFIX,dmmrex.com
+DOMAIN-SUFFIX,fanza.co.jp
+DOMAIN-SUFFIX,fanza.com
+DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,navismithapis-cdn.com
+IP-CIDR,125.6.189.7/32,no-resolve
+IP-CIDR,203.104.209.7/32,no-resolve

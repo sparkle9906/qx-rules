@@ -1,0 +1,14 @@
+# Auto-generated from QuantumultX/Cursor.list by scripts/sync_clients.py
+# Rules: 12
+DOMAIN-SUFFIX,anysphere.co
+DOMAIN-SUFFIX,anysphere.dev
+DOMAIN-SUFFIX,anysphere.inc
+DOMAIN-SUFFIX,cursor-aws.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.co
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.dev
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com

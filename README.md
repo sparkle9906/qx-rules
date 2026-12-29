@@ -50,6 +50,8 @@ python3 scripts/sync_clients.py --check
   - Automatically purges changed files on `purge.jsdelivr.net/gh/sparkle9906/qx-rules@main/<path>`.
   - Supports manual `workflow_dispatch` with `all: true` to purge all client files.
 
-## Notes on Redacted Templates
+## Notes on Redacted Templates & Client Syntax Differences
 
 - `Loon/Loon.conf` and `Shadowrocket/Shadowrocket.conf` contain **no** proxy subscriptions, private domains, or MitM certificate keys. After importing, add your subscription and enable/trust your MitM CA certificate in the client app.
+- **Loon**: uses `ipasn-url` for GeoLite2-ASN.mmdb, separates `[Remote Filter]` (`filter_*`) from visible region `[Proxy Group]` entries for clean 2-tier nesting, uses explicit LAN `IP-CIDR,...,DIRECT,no-resolve` rules instead of `GEOIP,LAN`, and includes `tag=` on `[Plugin]` entries.
+- **Shadowrocket**: renames `proxy`/`Final` to `🚀 节点选择`/`🐟 漏网之鱼` to avoid colliding with reserved keywords `PROXY`/`FINAL`, avoids spaces inside `policy-regex-filter` (uses `Hong.Kong` / `United.States`), disables `dns-direct-fallback-proxy`, and expands `host-wildcard` rules into explicit `DOMAIN`/`DOMAIN-SUFFIX` entries for maximum compatibility.

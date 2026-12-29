@@ -14,6 +14,7 @@ host-suffix, bbcmedia.co.uk, Other
 host-suffix, braintreegateway.com, Other
 host-suffix, braintreepayments.com, Other
 host-suffix, brew.sh, Other
+host-suffix, browserleaks.com, Other
 host-suffix, crisp.chat, Other
 host-suffix, debian.org, Other
 host-suffix, discomax.com, Other
@@ -40,7 +41,11 @@ host-suffix, githubusercontent.com, Other
 host-suffix, gitlab.com, Other
 host-suffix, hbo.com, Other
 host-suffix, hbomax.com, Other
+host-suffix, icanhazip.com, Other
 host-suffix, ip.sb, Other
+host-suffix, ipify.org, Other
+host-suffix, ipinfo.io, Other
+host-suffix, ippure.com, Other
 host-suffix, jsdelivr.net, Other
 host-suffix, jtvnw.net, Other
 host-suffix, licdn.com, Other
@@ -86,6 +91,7 @@ host-suffix, steamstatic.com, Other
 host-suffix, steamstore-a.akamaihd.net, Other
 host-suffix, steamusercontent-a.akamaihd.net, Other
 host-suffix, steamuserimages-a.akamaihd.net, Other
+host-suffix, test-ipv6.com, Other
 host-suffix, ttvnw.net, Other
 host-suffix, twitch.tv, Other
 host-suffix, twitchcdn.net, Other

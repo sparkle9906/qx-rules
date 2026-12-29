@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/China.list by scripts/sync_clients.py
-# Rules: 419
+# Rules: 420
 DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,download.jetbrains.com
 DOMAIN,images-cn.ssl-images-amazon.com
@@ -282,6 +282,7 @@ DOMAIN-SUFFIX,sina.com
 DOMAIN-SUFFIX,smtcdns.com
 DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,smzdm.com
+DOMAIN-SUFFIX,sogoucdn.com
 DOMAIN-SUFFIX,sohu.com
 DOMAIN-SUFFIX,sohucs.com
 DOMAIN-SUFFIX,soku.com

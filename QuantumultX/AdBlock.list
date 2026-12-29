@@ -224,7 +224,7 @@ host-suffix, ads-display-api.weverse.io, AdBlock
 host-suffix, lf3-creative.dailygn.com, AdBlock
 host-suffix, adx.halomobi.com, AdBlock
 host-suffix, ader.naver.com, AdBlock
-host-suffix, o30969.ingest.us.sentry.io, AdBlock
+host-suffix, sentry.io, AdBlock
 host-suffix, 50analytics.secureserver.net, AdBlock
 host-suffix, et.secureserver.net, AdBlock
 host-suffix, reportappgo.189.cn, AdBlock
@@ -242,3 +242,4 @@ host-suffix, sessions.bugsnag.com, AdBlock
 host-suffix, telemetry.yudaotor.me, AdBlock
 host-suffix, mobile.events.data.microsoft.com, AdBlock
 host-suffix, h-adashx4bc.ut.taobao.com, AdBlock
+host, alog-default.umeng.com.gds.alibabadns.com, AdBlock

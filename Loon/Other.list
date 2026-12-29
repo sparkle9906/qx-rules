@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/Other.list by scripts/sync_clients.py
-# Rules: 105
+# Rules: 111
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,bbcmedia.co.uk
 DOMAIN-SUFFIX,braintreegateway.com
 DOMAIN-SUFFIX,braintreepayments.com
 DOMAIN-SUFFIX,brew.sh
+DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,debian.org
 DOMAIN-SUFFIX,discomax.com
@@ -42,7 +43,11 @@ DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,hbo.com
 DOMAIN-SUFFIX,hbomax.com
+DOMAIN-SUFFIX,icanhazip.com
 DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ippure.com
 DOMAIN-SUFFIX,jsdelivr.net
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,licdn.com
@@ -88,6 +93,7 @@ DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,steamstore-a.akamaihd.net
 DOMAIN-SUFFIX,steamusercontent-a.akamaihd.net
 DOMAIN-SUFFIX,steamuserimages-a.akamaihd.net
+DOMAIN-SUFFIX,test-ipv6.com
 DOMAIN-SUFFIX,ttvnw.net
 DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,twitchcdn.net

@@ -237,3 +237,8 @@ host-suffix, mon16-normal-alisg.tiktokv.com, AdBlock
 host-suffix, rtlog22-normal-alisg.tiktokv.com, AdBlock
 host-suffix, log22-normal-useast1a.tiktokv.com, AdBlock
 host-suffix, log22-normal-alisg.tiktokv.com, AdBlock
+host-suffix, ad.us.sinaimg.cn, AdBlock
+host-suffix, sessions.bugsnag.com, AdBlock
+host-suffix, telemetry.yudaotor.me, AdBlock
+host-suffix, mobile.events.data.microsoft.com, AdBlock
+host-suffix, h-adashx4bc.ut.taobao.com, AdBlock

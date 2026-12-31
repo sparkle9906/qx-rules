@@ -243,3 +243,15 @@ host-suffix, telemetry.yudaotor.me, AdBlock
 host-suffix, mobile.events.data.microsoft.com, AdBlock
 host-suffix, h-adashx4bc.ut.taobao.com, AdBlock
 host, alog-default.umeng.com.gds.alibabadns.com, AdBlock
+host-suffix, shenshiads.com, AdBlock
+host, guanggao-prod.cn-shanghai.log.aliyuncs.com, AdBlock
+host, shence-api.mumu.163.com, AdBlock
+host, sentry.netease.com, AdBlock
+host, crash.rnote.com, AdBlock
+host, live-player-log.zijieapi.com, AdBlock
+host, wetelemetry.weixin.qq.com, AdBlock
+host, stats.snipaste.com, AdBlock
+host, ali-stats.jpush.cn, AdBlock
+host, gd-stats.jpush.cn, AdBlock
+host, tsis.jpush.cn, AdBlock
+host, status-ipv6.jpush.cn, AdBlock

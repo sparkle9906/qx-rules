@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/AdBlock.list by scripts/sync_clients.py
-# Rules: 245
+# Rules: 257
 DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,pgdt.ugdtimg.com
 DOMAIN-SUFFIX,adsmind.ugdtimg.com
@@ -245,3 +245,15 @@ DOMAIN-SUFFIX,telemetry.yudaotor.me
 DOMAIN-SUFFIX,mobile.events.data.microsoft.com
 DOMAIN-SUFFIX,h-adashx4bc.ut.taobao.com
 DOMAIN,alog-default.umeng.com.gds.alibabadns.com
+DOMAIN-SUFFIX,shenshiads.com
+DOMAIN,guanggao-prod.cn-shanghai.log.aliyuncs.com
+DOMAIN,shence-api.mumu.163.com
+DOMAIN,sentry.netease.com
+DOMAIN,crash.rnote.com
+DOMAIN,live-player-log.zijieapi.com
+DOMAIN,wetelemetry.weixin.qq.com
+DOMAIN,stats.snipaste.com
+DOMAIN,ali-stats.jpush.cn
+DOMAIN,gd-stats.jpush.cn
+DOMAIN,tsis.jpush.cn
+DOMAIN,status-ipv6.jpush.cn

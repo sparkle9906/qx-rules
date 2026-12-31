@@ -95,6 +95,7 @@ host-suffix, webpkgcache.com, Google
 host-suffix, webrtc.org, Google
 host-suffix, widevine.com, Google
 host-suffix, withgoogle.com, Google
+host-suffix, turns.goog, Google
 host-keyword, appspot, Google
 host-keyword, blogspot, Google
 host-keyword, gmail, Google

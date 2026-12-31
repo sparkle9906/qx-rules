@@ -99,6 +99,17 @@ host-suffix, twitchsvc.net, Other
 host-suffix, ubuntu.com, Other
 host-suffix, valvesoftware.com, Other
 host-suffix, venmo.com, Other
+host-suffix, binance.info, Other
+host-suffix, cleanip.io, Other
+host-suffix, coinbase.com, Other
+host-suffix, crunchyroll.com, Other
+host-suffix, deepl.com, Other
+host-suffix, ip.net.coffee, Other
+host-suffix, medium.com, Other
+host-suffix, okx.com, Other
+host-suffix, pixpix.com, Other
+host-suffix, quora.com, Other
+host-suffix, signal.org, Other
 host-keyword, -spotify-, Other
 host-keyword, mypikpak, Other
 host-keyword, paypal, Other

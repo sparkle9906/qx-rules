@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/Google.list by scripts/sync_clients.py
-# Rules: 112
+# Rules: 113
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,2mdn-cn.net
 DOMAIN-SUFFIX,abc.xyz
@@ -97,6 +97,7 @@ DOMAIN-SUFFIX,webpkgcache.com
 DOMAIN-SUFFIX,webrtc.org
 DOMAIN-SUFFIX,widevine.com
 DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,turns.goog
 DOMAIN-KEYWORD,appspot
 DOMAIN-KEYWORD,blogspot
 DOMAIN-KEYWORD,gmail

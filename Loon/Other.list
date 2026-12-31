@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/Other.list by scripts/sync_clients.py
-# Rules: 111
+# Rules: 122
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
@@ -101,6 +101,17 @@ DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,venmo.com
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,cleanip.io
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,crunchyroll.com
+DOMAIN-SUFFIX,deepl.com
+DOMAIN-SUFFIX,ip.net.coffee
+DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,pixpix.com
+DOMAIN-SUFFIX,quora.com
+DOMAIN-SUFFIX,signal.org
 DOMAIN-KEYWORD,-spotify-
 DOMAIN-KEYWORD,mypikpak
 DOMAIN-KEYWORD,paypal

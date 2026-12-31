@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/China.list by scripts/sync_clients.py
-# Rules: 420
+# Rules: 421
 DOMAIN,blzddist1-a.akamaihd.net
 DOMAIN,download.jetbrains.com
 DOMAIN,images-cn.ssl-images-amazon.com
@@ -377,6 +377,7 @@ DOMAIN-SUFFIX,zhimg.com
 DOMAIN-SUFFIX,zhipin.com
 DOMAIN-SUFFIX,zto.com
 DOMAIN-SUFFIX,zuoyebang.com
+DOMAIN-SUFFIX,wasu.tv
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,aliyun

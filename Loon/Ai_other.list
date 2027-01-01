@@ -1,5 +1,5 @@
 # Auto-generated from QuantumultX/Ai_other.list by scripts/sync_clients.py
-# Rules: 75
+# Rules: 83
 DOMAIN,trae-api-sg.mchost.guru
 DOMAIN-SUFFIX,augmentcode.com
 DOMAIN-SUFFIX,bolt.new
@@ -26,6 +26,9 @@ DOMAIN-SUFFIX,exafunction.com
 DOMAIN-SUFFIX,fal.ai
 DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,fpcdn.io
+DOMAIN-SUFFIX,fpjs.io
+DOMAIN-SUFFIX,fptls.com
 DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
@@ -65,6 +68,9 @@ DOMAIN-SUFFIX,pplx.io
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,sift.com
+DOMAIN-SUFFIX,siftscience.com
+DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,sydney.bing.com
@@ -75,3 +81,5 @@ DOMAIN-SUFFIX,udio.com
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com

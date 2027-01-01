@@ -1,5 +1,5 @@
 # Ai_other rules for Quantumult X
-# Rules: 75
+# Rules: 83
 
 host, trae-api-sg.mchost.guru, Ai_other
 host-suffix, augmentcode.com, Ai_other
@@ -27,6 +27,9 @@ host-suffix, exafunction.com, Ai_other
 host-suffix, fal.ai, Ai_other
 host-suffix, fal.media, Ai_other
 host-suffix, fireworks.ai, Ai_other
+host-suffix, fpcdn.io, Ai_other
+host-suffix, fpjs.io, Ai_other
+host-suffix, fptls.com, Ai_other
 host-suffix, gamma.app, Ai_other
 host-suffix, genspark.ai, Ai_other
 host-suffix, githubcopilot.com, Ai_other
@@ -66,6 +69,9 @@ host-suffix, pplx.io, Ai_other
 host-suffix, replicate.com, Ai_other
 host-suffix, replit.com, Ai_other
 host-suffix, runwayml.com, Ai_other
+host-suffix, sift.com, Ai_other
+host-suffix, siftscience.com, Ai_other
+host-suffix, stripe.com, Ai_other
 host-suffix, suno.ai, Ai_other
 host-suffix, suno.com, Ai_other
 host-suffix, sydney.bing.com, Ai_other
@@ -76,3 +82,5 @@ host-suffix, udio.com, Ai_other
 host-suffix, v0.app, Ai_other
 host-suffix, v0.dev, Ai_other
 host-suffix, windsurf.com, Ai_other
+host-suffix, withpersona.com, Ai_other
+host-suffix, yoti.com, Ai_other

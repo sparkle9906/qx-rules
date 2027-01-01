@@ -1,12 +1,21 @@
 # Claude rules for Quantumult X
-# Rules: 9
+# Rules: 18
 
+host, anthropic.auth0.com, Claude
+host, anthropic.com.cdn.cloudflare.net, Claude
 host, servd-anthropic-website.b-cdn.net, Claude
 host-suffix, anthropic.com, Claude
 host-suffix, clau.de, Claude
 host-suffix, claude.ai, Claude
+host-suffix, claude.app, Claude
 host-suffix, claude.com, Claude
 host-suffix, claude.gg, Claude
+host-suffix, claudemcpclient.com, Claude
+host-suffix, claudemcpcontent.com, Claude
 host-suffix, claudeusercontent.com, Claude
 host-keyword, anthropic, Claude
 host-keyword, claude, Claude
+ip-cidr, 153.61.208.0/20, Claude
+ip-cidr, 153.61.224.0/22, Claude
+ip-cidr, 160.79.104.0/21, Claude
+ip-asn, 399358, Claude
